@@ -56,7 +56,7 @@ RE_DNS_UCM2 = re.compile(r'^\|\|[a-z][-.*\d]')
 RE_DNS_UCM3 = re.compile(r'^\|\|[a-z]+\d+[a-z]')
 RE_DNS_UCM4 = re.compile(r'^\|\|([a-z]+[.-])+\d+[.-]')
 RE_DNS_UCM5 = re.compile(r'^\|\|(xn--|paht|thesac|xxx|zcc)')
-RE_DNS_UCM6 = re.compile(r'^\|\|(ag|aj|dt|lm|pi?c|ra|adt|ahp|api|akmh|aoyou|bmcdn|bnds|canser|data|)\d')
+RE_DNS_UCM6 = re.compile(r'^\|\|(aj|dt|lm|pi?c|ra|adt|agl|ahp|api|akmh|aoyou|bmcdn|bnds|canser|data|)\d')
 # URL规则
 RE_URL1 = re.compile(r'^\|?[-=:%&?!@*.\w]')
 RE_URL2 = re.compile(r'^/[\d\W_]')
