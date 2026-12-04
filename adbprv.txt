@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-03 05:59:54 UTC
-! Total Rules: 3434
+! Last Updated: 2026-12-04 07:30:16 UTC
+! Total Rules: 3441
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -211,6 +211,7 @@
 /cdn/shopifycloud/consent-tracking-api/*
 /cdn_cookie_service.html
 /census/recordhit
+/cgi-bin/count.cgi?
 /chartbeat.js
 /chartbeat.min.js
 /checkout/offer/trackshow
@@ -312,6 +313,7 @@
 /eulerian.js
 /eumcollector/beacons/*
 /ev.gif?_rand=
+/event-tracking.js
 /event.cgi?
 /event.gif?
 /event/trigger?
@@ -321,6 +323,7 @@
 /events/counter?
 /events/impression?
 /events/track/*
+/events/tracking
 /events/view?
 /eventsbeacon?
 /eventtracking/*
@@ -488,7 +491,6 @@
 /json/count?
 /kameleoon.js
 /kameleoon/script.js
-/kimonix_analytics.js
 /koko-analytics-collect.php
 /koko-analytics/*/script.js
 /lasso-ga.
@@ -601,6 +603,7 @@
 /o.gif?
 /o_tealium.js
 /oa-tracking?
+/oas_analytics.js
 /official-facebook-pixel/js/facebook_signal.js
 /omgpixel_validation_osp.json?
 /omniture/visitorapi.
@@ -835,6 +838,7 @@
 /smetrics.*/b/ss/*
 /smetrics.*/id?
 /smi/fp.min.js
+/smile_elasticsuitetracker/js/tracking.min.js
 /smrwv/v1/webvital
 /snowplow.js
 /solid.gif?z=
@@ -1042,6 +1046,7 @@
 /wix-engage-visitors-
 /wmxtracker.js
 /woocommerce-analytics/*
+/woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
@@ -1077,7 +1082,6 @@
 /wp-stats-manager/js/wsm_new.js
 /wpm/strict/app/web-pixel
 /wpm@*/web-pixel-
-/wpr-beacon.min.js
 /writelog.js
 /wt-connect-pixel/carts/init?
 /wt?p=
@@ -1304,6 +1308,7 @@
 ||baqend.com/v*/speedkit/signals?
 ||basis.net/assets/up.js
 ||basspro.com/*/track?
+||basspro.com/api/*/analytics/
 ||bathandbodyworks.com/lsxlyya5/init.js
 ||bayshop.com/img/svg/track
 ||bazaarvoice.com^*/magpie.js
@@ -1542,6 +1547,7 @@
 ||crunchbase.com/*/collector|
 ||crunchyroll.com/tracker
 ||crunchyroll.com/versioned_assets/js/tracking^
+||ctrmi.cn/t/
 ||cultofmac.com/presslabs.js
 ||cursor.com/an/5nfopzqoic99q/
 ||cursor.com/metrics/
@@ -2470,6 +2476,8 @@
 ||onesignal.com/webpushanalytics
 ||onetwotrip.com/_api_misc/kismx/e^
 ||onetwotrip.com/_avia/statistics/
+||online-serial.com/events|
+||online-serial.com/stat|
 ||onlinepngtools.com/images/examples-onlinepngtools/single-opaque-pixel.png
 ||onlyfans.com/*/stats-collect
 ||onoffmix.com/api/log/
@@ -2825,7 +2833,6 @@
 ||slack.com/clog/track/
 ||slashdot.org/images/js.gif
 ||slate.com/analytics?
-||slorepo.com/v2/assets/srmeasure.js
 ||smallpdf.com/build/track-js.js
 ||smart-bdash.com/receptions/action/impression
 ||smart-bdash.com/tracking-script/
