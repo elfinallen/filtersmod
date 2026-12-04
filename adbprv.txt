@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-04 07:30:16 UTC
-! Total Rules: 3441
+! Last Updated: 2026-12-04 20:17:10 UTC
+! Total Rules: 3447
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -291,6 +291,7 @@
 /dg/default/cs?
 /dg/default/rest/*
 /dg/default/rest/rpc/*
+/didomi-unblocker.min.js
 /diffuser.js
 /discourse-fingerprint_
 /dispatch.fcgi?
@@ -682,6 +683,7 @@
 /pixel.track?
 /pixel/?block_id=*&hash=*&host=
 /pixel/impression^
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/view?
 /pixel?clientid=
@@ -1814,6 +1816,7 @@
 ||freehostedscripts.net/ocounter.
 ||freepik.com/_ga?
 ||freepornq.com/counter/
+||french-stream.net/hists/
 ||friends2follow.com/f2fi.php^
 ||froomle.com/api/*/events
 ||frysfood.com/assets/*/collect?
@@ -2019,6 +2022,7 @@
 ||hsmoa.com/media/buzzni_rt.min.js
 ||huawei.com/*/hwautocomplete/
 ||hubpages.com/ctracker/
+||hubspot.com/api/usage-logging/
 ||hubspot.com/img/trackers/
 ||huffpost.com/ping?
 ||hukuki.net/analyticsjs.js
@@ -2696,6 +2700,7 @@
 ||relish.com/js/active-campaign-form.js
 ||remarkable.com/api/proxy/marker
 ||rent.com/api/analytics|
+||rentecdirect.com/lib/rentec/analytics
 ||researchgate.net/beacon/
 ||researchgate.net/track/
 ||reservationday.com/metrics/
@@ -2978,6 +2983,7 @@
 ||techrepublic.com/api/ado/
 ||teknolojituru.com/api/tracking
 ||tekoki-fuzoku-joho.com/js/alinkprepare*.js
+||telegram.org/pxl
 ||temu.com/*/api/firefly/exp-config
 ||temu.com/api/adx/
 ||temu.com/api/adx/cm/pixel-xandr

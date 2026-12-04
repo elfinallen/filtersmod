@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-04 07:30:14 UTC
-! Total Rules: 1691
+! Last Updated: 2026-12-04 20:17:08 UTC
+! Total Rules: 1692
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1226,6 +1226,7 @@
 ||oschina.net/promotion/
 ||oschina.net/uploads/cooperation/
 ||otomi-games.com/wp-content/uploads/*-ad-728-
+||overclock.net/js/california/dist/adshieldedgecacheabexp.
 ||pandora.com/api/v1/ad/
 ||panelook.com/images/ad/
 ||panjin.net/ichat2/adhtml.htm
