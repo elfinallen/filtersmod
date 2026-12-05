@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-05 05:55:15 UTC
-! Total Rules: 3446
+! Last Updated: 2026-12-05 19:51:19 UTC
+! Total Rules: 3461
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -12,6 +12,7 @@
 /access.php?referrer=
 /acclog.cgi?
 /acclog.js
+/acctag.js
 /action/analytics
 /activecampaign-subscription-forms/site_tracking.js
 /adds/counter.js
@@ -40,7 +41,6 @@
 /akamai/*/mediaanalytics/mediaanalytics.min.js
 /alog.min.js
 /alog.mobile.min.js
-/amc.gif?
 /amplitude-*-min.gz.js
 /analysis-logger/*
 /analysis/accesslog?
@@ -163,7 +163,6 @@
 /blank.gif?*%
 /blank.gif?*&
 /bloomreach.js
-/boost-pfs-analytics-custom.js
 /boost-sd-analytic.js
 /bootstrap/metrics.js
 /bpix.bmp?b=
@@ -238,7 +237,6 @@
 /cocoon-master/lib/analytics/access.
 /cocoon-master/lib/analytics/access.php?
 /cofinahits.js
-/cogi-etracker.js
 /cohesion-latest.min.js
 /cohesion-tpo.min.js
 /cohesion/xs2.html
@@ -336,6 +334,7 @@
 /exponea.min.js
 /ezais/analytics
 /ezais/analytics?
+/facebook-capi/event
 /facebook-pixel-worker.js
 /facebook-pixel.js
 /facebook_fbevents.
@@ -399,6 +398,7 @@
 /googleanalyticactionlib.js
 /googleanalytics.js
 /googleanalytics4.js
+/googlesitekit-events-
 /googletag.js
 /googletrack.js
 /gs.gif?
@@ -468,12 +468,14 @@
 /intercept/intercept.js
 /internal-stats-lite/p.php?
 /internal-stats/pixel/*
+/iokarsten/event
 /itmdp_code.js
 /j.gif?
 /javascripts/browserfp.min.js?templateid=
 /jc/gtm.js
 /jquery.analytics.js
 /jquery.iframetracker.min.js
+/js-mixpanel-
 /js-sdk-event.min.js
 /js/ad_insight/*
 /js/counter.js?
@@ -669,6 +671,7 @@
 /pix.fcg?
 /pix.gif?
 /pixel-caffeine/build/frontend.js
+/pixel-events.js
 /pixel-manager.js?
 /pixel-page.html
 /pixel-tracking.
@@ -1007,7 +1010,6 @@
 /v1/external/visitor|
 /v1/rgstr?k=client-
 /v1/tracker.js
-/v1/vitals?
 /v2/pv-data?
 /v4/metrics
 /vanillaanalytics/js/vendors/js.cookie.js
@@ -1032,6 +1034,7 @@
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-vitals-ga4.js
 /web-vitals-tracker.js
 /web-vitals-with-attribution.js
 /web_analytics/*
@@ -1556,11 +1559,13 @@
 ||cvs.com/shop-assets/proxy/criteo^
 ||cycling74.com/web/matomo/
 ||d-rw.com/scripts/tracker.js
+||dailybreeze.com/script.js
 ||dailymail.com/zephr/features
 ||dailymotion.com/gravity/report
 ||dailymotion.com/logger/
 ||dailymotion.com/logger/*?session_id=
 ||dailymotion.com^*/log/
+||dailynews.com/script.js
 ||dailywire.com/*/v*/analytics/
 ||daioncdn.net/events?
 ||danawa.com/logger/
@@ -1614,6 +1619,7 @@
 ||dollartree.com/ccstoreui/*/analytics/
 ||donga.com/proc/ad_history
 ||doofinder.com/api/v*/stats/
+||doofinder.com/api/v2/stats/
 ||doordash.com/iguazu-edge/
 ||doublepimp.com/scripts/analytics/
 ||douyucdn.cn/fish3/1.gif
@@ -1656,6 +1662,7 @@
 ||easeus.com/default/js/marketing.js
 ||easeus.com/default/js/sensorsdata/
 ||easeus.com/proxydirectory/*/pageinfo
+||eastbaytimes.com/script.js
 ||eastmoney.com/usercollect/
 ||eastmoney.com/web/prd/jump_tracker.js
 ||ebay.com/api/client-logging
@@ -2092,7 +2099,6 @@
 ||instagram.com/logging_client_events
 ||instagram.com/paid_ads/
 ||instagram.com/static/bundles/*/embedasynclogger.js
-||instructables.com/counter
 ||internethaber.com/ajax/hit-increment
 ||interpark.com/elog
 ||interpark.com/logs/
@@ -2335,6 +2341,7 @@
 ||mercadolibre.com/tracks^
 ||mercari.com/gtm/
 ||mercdn.net/assets/scripts/raphaelp
+||mercurynews.com/script.js
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||messenger.com/ajax/bnzai?
 ||meta.com/*/fl?*comet_req=*&__user=
@@ -2366,6 +2373,7 @@
 ||moviefone.com/ping?
 ||movieweb.com/strpixel.png
 ||mozilla.org/media/js/firefox_new_pixel.
+||mozilla.org/media/js/gtm-snippet.
 ||msecnd.net/scripts/jsll-
 ||msgsndr.com/funnel/event
 ||msn.com/*/_log?
@@ -2528,6 +2536,7 @@
 ||pardot.com/pd.js
 ||parismatch.com/a/p_pm.js
 ||parismatch.com/build/outbrain-tag.*.js
+||pasadenastarnews.com/script.js
 ||patreon.com/api/tracking
 ||patreon.com/api/tracking^
 ||payments-amazon.com^*/analytics.js
@@ -2609,6 +2618,7 @@
 ||potensic.com/npublic/libs/widget/sensors/
 ||pptv.com/webdelivery/
 ||practicequiz.com/responsive/js/ga.js
+||pressenterprise.com/script.js
 ||prezi.com/*/log/json^
 ||pricespider.com/impression/
 ||print24.com/api/*/analytics/
@@ -2692,6 +2702,7 @@
 ||redfast.com/ping/
 ||redfin.com/rift?
 ||redgifs.com/v2/metrics/
+||redlandsdailyfacts.com/script.js
 ||redpocket.com/js/trackweb.js
 ||reibootmac.com/script/rn_event_track_v*.min.js
 ||reise.com/js/webtrekk
@@ -2757,9 +2768,11 @@
 ||samsung.com^*/scripts/tracking.js
 ||samsungtechwin.com/*.gif?e=
 ||samsungtechwin.com/*.gif?orig=
+||sandiegouniontribune.com/script.js
 ||savefrom.net/build/js/basicmetricstracking.js
 ||savefrom.net/build/js/experimentloader.js
 ||sayurbox.com/v1/track.gif
+||sbsun.com/script.js
 ||scanalert.com/meter/
 ||scheels.com/metrics/
 ||schemaapp.com/pagecount
@@ -2792,6 +2805,7 @@
 ||sfchronicle.com/api/client-logs
 ||sfgame.net/tracking_ggs.php
 ||sfstatic.net/build/js/basicmetricstracking.*.js
+||sgvtribune.com/script.js
 ||shallspark.com/athena/tracking/
 ||shalltry.com/athena/
 ||shazam.com/services/metrics/
@@ -2926,6 +2940,7 @@
 ||ststandard.com/ping
 ||stylitics.com/api/engagements
 ||stytch.com/sdk/v1/events
+||subsplease.org/analytics
 ||sumaity.com/js/press/analytics_scroll.js
 ||sumaity.com/script/analytics/s_code.js
 ||sumo.com/api/event/
@@ -3065,7 +3080,6 @@
 ||toyokeizai.net/op/analytics.js
 ||tp-em.com/collect
 ||tp-link.com^*/addhits.html
-||tpembars.com/collect
 ||tpucdn.com/js/ga-*.js
 ||tracemyip.org/vlg/lgurl.php
 ||traceparts.com/logs
@@ -3287,6 +3301,7 @@
 ||whitepages.com/api/log-
 ||whitepages.com/static/dist/setupgaconfig.js
 ||whitepages.com/static/dist/web-vitals.attribution.
+||whittierdailynews.com/script.js
 ||widgeo.net/compteur.php?
 ||widgeo.net/geocompteur/
 ||widgeo.net/hitparade.php
