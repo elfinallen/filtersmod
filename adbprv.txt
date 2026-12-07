@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-06 19:51:01 UTC
-! Total Rules: 3459
+! Last Updated: 2026-12-07 06:04:25 UTC
+! Total Rules: 3457
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -1699,6 +1699,7 @@
 ||enuri.com/*/js/logtailfunc.js
 ||enuri.com/view/loginsert_
 ||episerver.net/ia.gif?r=
+||episerver.net/ia.js
 ||eporner.com/beacon.php
 ||eporner.com/xhr/video-heatmap/
 ||eromon.net/bin/movie/click_count.php
@@ -2597,8 +2598,6 @@
 ||pockettactics.com/cdn-cgi/trace
 ||poe.com/api/ping
 ||poki.com/rmt/
-||polarbyte.com/scripts/latest/reach/pb-reach.iife.min.js
-||polarbyte.com/scripts/latest/survey/pb-survey.iife.min.js
 ||popularmechanics.com/_assets/oply/
 ||popularwidget.com/tracker/
 ||pornbest.org/site/stat?
@@ -2710,7 +2709,6 @@
 ||remarkable.com/api/proxy/marker
 ||rent.com/api/analytics|
 ||rentecdirect.com/lib/rentec/analytics
-||researchgate.net/beacon/
 ||researchgate.net/track/
 ||reservationday.com/metrics/
 ||restaurantguru.com/ajax/logab
@@ -3012,6 +3010,7 @@
 ||termsfeed.com/track/
 ||tetori-colorme.com/share/js/tracking.js
 ||tezfiles.com/log|
+||tgalileo.com/collect
 ||the-race.com/.ghost/analytics/
 ||the-sun.com/assets/client/analyticslisteners*.js
 ||the-sun.com/assets/optimizely/
@@ -3080,7 +3079,6 @@
 ||tp-link.com^*/addhits.html
 ||tpucdn.com/js/ga-*.js
 ||tracemyip.org/vlg/lgurl.php
-||traceparts.com/logs
 ||trackjs.com/usage.gif?
 ||tradablebits.com/pixels/
 ||tradingview.com/ping
