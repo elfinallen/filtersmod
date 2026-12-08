@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-08 01:13:46 UTC
-! Total Rules: 3458
+! Last Updated: 2026-12-08 23:04:07 UTC
+! Total Rules: 3422
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -96,7 +96,6 @@
 /api/v1/metrics
 /api/v2/collector
 /api/viewcontent.php?
-/api_ip_info.php
 /apilog?
 /app.php/ads/*
 /app/eclog/js/cid.generate.js
@@ -317,7 +316,6 @@
 /event.cgi?
 /event.gif?
 /event/trigger?
-/event_log/*
 /eventlog.ajax
 /events/analytics/*
 /events/counter?
@@ -744,6 +742,7 @@
 /pv_count.
 /pvcountup.
 /pvevents.gif?
+/pvlog.js
 /px.gif?
 /px.js?ch=
 /px/?rand=
@@ -831,6 +830,7 @@
 /showhits.php?
 /shreddit/perfmetrics
 /si-tracking.
+/sig/1?domain=
 /simpleeulerian.
 /sk-park.php?pid=
 /smart-pixel.min.js
@@ -1049,7 +1049,6 @@
 /wix-engage-visitors-
 /wmxtracker.js
 /woocommerce-analytics/*
-/woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
@@ -1110,8 +1109,6 @@
 /ztagtrackedevent/*
 /zz.gif?url=
 ||*report.wc.yahoodns.net/cs/
-||a*.pr-cy.ru/stat/
-||a-mpd.com/pixel.png
 ||aa.com/aileron/api/log|
 ||aawsat.com/pageview/
 ||aawsat.com/srpc.js
@@ -1264,6 +1261,7 @@
 ||at_w_atexxpressdata-c3a3188a23.exxpress.at^
 ||atgsvcs.com/js/atgsvcs.js
 ||ati-host.net/hit.xiti?s=
+||atlassian.net/gateway/api/telemetry|
 ||att.com/msapi/chatlogicprocessor/v*/user/events
 ||att.com/ssaf/ssafc/v1/controllerdata
 ||audiorelay.net/cf/js/plsbl.outbound-links.js
@@ -1316,9 +1314,6 @@
 ||bayshop.com/img/svg/track
 ||bazaarvoice.com^*/magpie.js
 ||bbc.com/ngas/latest/dotcom-analytics.js
-||bc0a.com/api/
-||bc0a.com/autopilot/
-||bc0a.com/marvel.js
 ||bcbits.com/bundle/*/analytics-*.js
 ||bdg.com/event?
 ||beautypie.com/*?apikey=*&version=*&loaderversion=
@@ -1374,7 +1369,6 @@
 ||box.com/data/ptm.gif/
 ||box.com/index.php?rm=box_gen204_batch_record
 ||box.com/securemetric/
-||boy18tube.com/analytics.js
 ||boyplus.net/589n/
 ||brandcdn.com/pixel/
 ||brave.com/static-assets/js/analysis.js
@@ -1557,7 +1551,6 @@
 ||cvs.com/api/web/vitals/
 ||cvs.com/shop-assets/proxy/criteo^
 ||cycling74.com/web/matomo/
-||d-rw.com/scripts/tracker.js
 ||dailybreeze.com/script.js
 ||dailymail.com/zephr/features
 ||dailymotion.com/gravity/report
@@ -1733,6 +1726,7 @@
 ||expedia.com^*/evaluateexperimentsandlog
 ||expedia.com^*/logexperiments
 ||extremetech.com/sbs/beacon.js
+||eyebuydirect.com/conversion/log?
 ||ezneering.com/wp-content/plugins/hashbar-wp-notification-bar/assets/js/analytics.js
 ||ezoic.net/ezqlog?
 ||facebook.com*/impression.php
@@ -1797,7 +1791,6 @@
 ||flipkart.com/api/3/data/collector/
 ||flipkart.net/*/*/tracker/
 ||flipp.com/beacons
-||flirt4free.com/pixel/
 ||flixcar.com/*/tracking/
 ||flixtrz.com/api/analytics/watch-event|
 ||flowgpt.com/*/track|
@@ -1805,8 +1798,6 @@
 ||flux-cdn.com/*/analytics/
 ||fmkorea.com/_call/background_nickname.php
 ||fonts.net/t/trackingcode.js
-||food4less.com/atlas/v*/clickstream/
-||food4less.com/clickstream/
 ||fool.com/tracking/
 ||forbiddenbodyjewelry.com/wp-json/pys-*/event
 ||forocoches.com/image/nada.gif
@@ -1823,7 +1814,6 @@
 ||freepik.com/_ga?
 ||freepornq.com/counter/
 ||french-stream.net/hists/
-||friends2follow.com/f2fi.php^
 ||froomle.com/api/*/events
 ||frysfood.com/assets/*/collect?
 ||fspark-ap.com/ft/analytics_log
@@ -2127,7 +2117,6 @@
 ||ixigua.com/at/log/
 ||izlesene.com/js/site/tracker.js
 ||janitorai.com/jstats/
-||jav4tv.com/player/analytics
 ||javedit.com/e/public/viewclick/
 ||javhd.com/ascripts/gcu.js
 ||javynow.com/ajax/access.php
@@ -2281,8 +2270,6 @@
 ||luckyduckgames.com/global/index.php?controller=statistics
 ||luisaviaroma.com/dynamic/log
 ||lulus.com/api/tracking/events
-||m-economynews.com/weblog/gtracker
-||m-oo-m.com/data/report/
 ||macys.com/eventswar/
 ||macys.com/tag_path/
 ||mailchimp.com/metrics/
@@ -2365,6 +2352,7 @@
 ||ml314.com/csync.ashx^
 ||mlstatic.com/analytics/
 ||mmcdn.com/events/
+||mmopixel.com/fuiy/
 ||monster-strike.com/assets/scripts/tracking.js
 ||monster.com/visitor/tracking-v11.js
 ||motorsport.com/pageinfo/stat/
@@ -2472,6 +2460,7 @@
 ||octobrowser.net/hs/scriptloader/
 ||oculus.com/ajax/bz?
 ||odsyms15.com/impression?
+||odysee.com/reports/
 ||oeksound.com/pl/api/event
 ||offer-link.com/collect-click.php
 ||office.net/*/web-vitals.*.js
@@ -2553,14 +2542,11 @@
 ||paypalobjects.com/web/res/*/js/summary-analytics.js
 ||paytr.com/securemetric/
 ||pazarama.com/event-collector-worker.js
-||pc161021.com/scripts/noui/eventlogger.js
-||pc161021.com/scripts/noui/statprovider.js
 ||pcapredict.com/js/sensor.js
 ||pcgamesn.com/cdn-cgi/trace
 ||pcgamesn.com/cdn-cgi/trace|
 ||pcmag.com/js/ga.js
 ||pcmag.com/js/z0wvjcbseegloxixoqvewq.min.js
-||pd5sngsre3.net/g/hn.js
 ||pdfcrowd.com/pls/api/event
 ||peacocktv.com/*/tracking/
 ||pearson.com/assets/*/collect
@@ -2720,7 +2706,6 @@
 ||reutersmedia.net/resources_v*/js/*-track
 ||review*.cre.ma/events?
 ||revistamundodiners.com/wp-content/plugins/goal-tracker-ga/public/js/wp-goal-tracker-ga-public.js
-||revopoint3d.com/api/collect
 ||ridge.com/cdn/shopifycloud/media-analytics/
 ||ridgemerino.com/api/collect
 ||ridibooks.com/_ext/g/js?id=
@@ -2733,7 +2718,6 @@
 ||rokt.com/v1/events^
 ||rokt.com/v2/metrics^
 ||roku.com/api/v1/addressability/heartbeat
-||rome2rio.com/api/json/logcorewebvitals
 ||roomvo.com/services/event/
 ||route.com/collect
 ||rss-loader.com/track/
@@ -2884,6 +2868,7 @@
 ||sopoe.cn/index.php/user/ajax_ulog/
 ||soufun.com/stats/
 ||soundcloud.com/v*/events
+||soundcore.com/metrics?
 ||southwest.com/di/swadc/beacon/
 ||southwindairlines.com/*/app.dto.telemetry.
 ||sovetnik.net/count
@@ -2961,8 +2946,6 @@
 ||symbaloo.com/static/banners/*/pwanalytics-*.js
 ||syteapi.com/et?
 ||syteapi.com/et?*name=
-||t*.daumcdn.net/midas/rt/dk_bt/roosevelt_dk_bt.js
-||t-mobile.com/self-service-commerce/v1/logging
 ||taboola.com/gtm/
 ||taggstar.com^*/taggstar.min.js
 ||tagsd.com/newserving/tracking_id.php^
@@ -3182,7 +3165,6 @@
 ||unibet.com/orval/tracking/lastclick.min.js
 ||unifyintent.com/analytics/
 ||unileversolutions.com/*/js/trackuser.
-||unity3d.com/v1/events
 ||unpkg.com/analytics-plugin-trackable
 ||unpkg.com/web-vitals
 ||unsplash.com/nabc^
@@ -3203,7 +3185,6 @@
 ||usnews.com/static/esi/usn-geo.json
 ||uta-net.com/res/banner_count_js.php
 ||uta-net.com/res/getreco.php
-||v*.astar.bz/*/ping.gif
 ||valueresearchonline.com/assets/js/gtag.js
 ||vantastic-foods.com/dlyx/tms.js
 ||vecer.com/js/remp.js
@@ -3267,7 +3248,6 @@
 ||wayfair.com/a/campaign_management/tag/get_tracking_tags
 ||wayfair.com/api/observability/v*/log|
 ||wccftech.com/cnt*.js?ts=
-||wct-1.com/wct.js
 ||wealthfront.com/event
 ||wealthfront.com/track_next?p=
 ||weather.com/weather/assets/omniture-app-measurement.*.js
@@ -3336,17 +3316,6 @@
 ||wpastra.com/wp-content/plugins/cross-domain-tracker-for-affiliatewp/
 ||wpdigital.net/metrics/
 ||wzzm13.com/taboola_
-||x.com/1.1/graphql/app_context.json
-||x.com/1.1/graphql/user_flow.json
-||x.com/1.1/graphql/viewer_context.json
-||x.com/1.1/jot
-||x.com/i/api/1.1/graphql/app_context.json
-||x.com/i/api/1.1/graphql/viewer_context.json
-||x.com/i/api/1.1/jot
-||x.com/i/api/1.1/jot/client_event.json
-||x.com/i/csp_report
-||x.com/i/jot
-||x.com^*/log.json
 ||xboxservices.com/xboxcomfd/experimentation?
 ||xcafe.com/track/impression?
 ||xero.com/api/events/
@@ -3359,14 +3328,9 @@
 ||xing.com/collect/
 ||xing.com/logjam/
 ||xinnet.com/dcp/javascript/fingerprint2.min.js
-||xn--pckua2a7gp15o89zb.com/api/am/v1/t?
-||xn--pckua2a7gp15o89zb.com/api/t/v*/vit
-||xn--pckua2a7gp15o89zb.com/api/tracking.js
 ||xnxx.com/picserror/
 ||xsplit.com/_gtm.js
 ||xvideos.com/picserror/
-||xxxbunker.com/ajax/guestlog
-||xxxbunker.com/ajax/viewlog
 ||yaanimail.com/assets/js/facebook/pageview.js
 ||yahoo.com/_td/api/resource/nativeadservice
 ||yahoo.com/_td/api/resource/streamservice.ads;ads=
