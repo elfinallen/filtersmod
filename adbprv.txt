@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-07 06:04:25 UTC
-! Total Rules: 3457
+! Last Updated: 2026-12-08 01:13:46 UTC
+! Total Rules: 3458
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -2201,6 +2201,7 @@
 ||lastpass.com/m.php/loadanalytics2
 ||lastpass.com/m.php/proxy_tracker
 ||ldlc.com/v4px/js/ldlcmachine.js
+||ldplayer.net/api/visitor-signal|
 ||leadpages.net/*/tracking.js
 ||leakgallery.com/api/lg/
 ||lecturas.com/content/*/js/trackpopup.js

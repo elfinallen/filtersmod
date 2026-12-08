@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-07 06:04:18 UTC
-! Total Rules: 1646
+! Last Updated: 2026-12-08 01:13:44 UTC
+! Total Rules: 1648
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1563,6 +1563,8 @@
 ||xizi.com/js/rotator.js
 ||xkzzz.com/zb_users/plugin/morelinks/morelinks.
 ||xl720.com/tmp/
+||xmoviesforyou.com/dist/js/popup.js
+||xmoviesforyou.com/live/api/v*/cross-promo?
 ||xmrc.com.cn/net/info/html/
 ||xn--p3tv7h.com/imgs/uxuan2.jpg
 ||xnnews.com.cn/tpl/material/
