@@ -175,7 +175,7 @@ def filter_url_rules(lines):
         line = line.lower().strip()
         if not line:
             continue
-        if RE_DNS.match(line) or RE_DNS_UCM1.match(line):
+        if RE_DNS.match(line) or RE_DNS_UCM1.match(line) or RE_DNS_UCM2.match(line) or RE_DNS_UCM3.match(line) or RE_DNS_UCM4.match(line) or RE_DNS_UCM5.match(line) or RE_DNS_UCM6.match(line):
             continue
         if RE_DNS_URL.match(line):
             continue
