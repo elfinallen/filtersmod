@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-08 23:04:07 UTC
-! Total Rules: 3422
+! Last Updated: 2026-12-09 09:32:07 UTC
+! Total Rules: 3402
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -88,7 +88,6 @@
 /api/pageview?
 /api/site/tracking-config/*
 /api/t/c|
-/api/t/gtm/*
 /api/track?guid
 /api/v1/endpointtracker
 /api/v1/firehose/batch
@@ -178,7 +177,6 @@
 /call.tracker.js
 /caos-analytics/*.js
 /cb-pixel.gif?
-/ccm/collect?
 /cdn-cgi/pe/bag2?*bluekai.com
 /cdn-cgi/pe/bag2?*bounceexchange.com
 /cdn-cgi/pe/bag2?*cdn.onthe.io%2fio.js
@@ -238,7 +236,6 @@
 /cofinahits.js
 /cohesion-latest.min.js
 /cohesion-tpo.min.js
-/cohesion/xs2.html
 /collect-*/pageview|
 /collect.gif?
 /collect/metric|
@@ -384,7 +381,6 @@
 /genesis/lib/js/skip-links.min.js
 /get/*/inventory|
 /get/*/live/_/jts.js
-/get_cookie_id?cookie_domain=
 /get_geoip?
 /get_site_data?requestuuid=
 /get_tracking_url.
@@ -550,6 +546,7 @@
 /mai-publisher-analytics.js
 /martypixel?
 /master-amg-plugin/assets/js/page-view-ga.js
+/mati.gif?v=
 /matomo.php
 /matomo.php?action_name=
 /matomo.php?idsite=
@@ -559,7 +556,6 @@
 /metric/?mid=
 /metric/?wid=
 /metrica/sp.js
-/metrics/ga/*
 /metrics/log-
 /metrics/rum
 /metrics/statsd/*
@@ -717,7 +713,6 @@
 /plugins/wp-rocket/assets/js/wpr-beacon.
 /pmc-google-universal-analytics/*
 /pmfastclick.min.js
-/post-views-counter-pro/js/crawler-detect.js
 /post-views-counter-pro/js/frontend.js
 /posthog-recorder.js
 /posthog/ingest/*
@@ -759,7 +754,6 @@
 /rd-js-integration.min.js
 /rdstation-popup.min.js
 /realtimeapi/impression?
-/record-impressions?
 /referrer.js
 /relevanceapi/visitorinfo
 /remote-weblab-triggers/*
@@ -806,12 +800,10 @@
 /seo/pagestat/*
 /service_worker/6al0/sw.js
 /service_worker/6al0/sw_iframe.html
-/set_cookie?val=
 /set_tracking.js
 /sfdc/networktracking.js
 /sfp/universal_analytics.min.
 /sftouch?branchid=
-/sgtm/g/*
 /share/js/ganalytics.js
 /sharecounts.
 /shared-content/art/stats/common/tracker.js
@@ -843,7 +835,6 @@
 /smetrics.*/id?
 /smi/fp.min.js
 /smile_elasticsuitetracker/js/tracking.min.js
-/smrwv/v1/webvital
 /snowplow.js
 /solid.gif?z=
 /sp-2.0.0-dm-0.1.min.js
@@ -911,7 +902,6 @@
 /ticimax/analytics.js
 /tilda-stat-1.0.min.js
 /tmpixel.min.js|
-/tms?id=
 /tnc.js?h=
 /tncms/tracking.js
 /tns-counter.js
@@ -1005,8 +995,6 @@
 /v.gif?t=
 /v1/adn/visit|
 /v1/care/engagement/ux/bundle.js?
-/v1/events/publish|
-/v1/external/visitor|
 /v1/rgstr?k=client-
 /v1/tracker.js
 /v2/pv-data?
@@ -1108,7 +1096,6 @@
 /zhugeio.js
 /ztagtrackedevent/*
 /zz.gif?url=
-||*report.wc.yahoodns.net/cs/
 ||aa.com/aileron/api/log|
 ||aawsat.com/pageview/
 ||aawsat.com/srpc.js
@@ -1552,7 +1539,6 @@
 ||cvs.com/shop-assets/proxy/criteo^
 ||cycling74.com/web/matomo/
 ||dailybreeze.com/script.js
-||dailymail.com/zephr/features
 ||dailymotion.com/gravity/report
 ||dailymotion.com/logger/
 ||dailymotion.com/logger/*?session_id=
@@ -1594,7 +1580,6 @@
 ||digitaltrends.com/wp-content/themes/dt-stardust/assets/scripts/js/dt-gtm-events.min.js
 ||digitaltrends.com/wp-content/themes/dt-stardust/assets/scripts/js/dt-metrics.min.js
 ||dingxiang-inc.com/ctu-group/constid-js/index.js
-||dior.com/contcdc/
 ||discord.com/api/track
 ||discord.com/api/v*/science
 ||disqus.com/api/ping
@@ -2031,7 +2016,6 @@
 ||idealo.net/*webtrekk
 ||ifeng.com/i?p=
 ||ifsagram*.com/vt_beacon.php
-||iheart.com/api/v3/playback/reporting
 ||iheart.com/events
 ||ikarishintou.com/js/outloging*.js
 ||ilikenews.com/core/modules/statistics/statistics.php
@@ -2294,7 +2278,6 @@
 ||massivecams.com/api/events
 ||massivecams.com/api/statsd
 ||massivecams.com/api/v1/activity
-||masterclass.com/qz6s/
 ||matterport.com/nextjs-assets/scripts/aapl-campaign-tracking.js
 ||matterport.com/nextjs-assets/scripts/migrate-utm.js
 ||matterport.com/nextjs-assets/scripts/segment.js
@@ -2344,7 +2327,6 @@
 ||microsoft.com/etc.clientlibs/microsoft/clientlibs/exp-analytics/
 ||microsoft.com/library/svy/broker.js
 ||miniwebtool.com/js/mwt-analytics.
-||mirakl.net/mtag.min.js
 ||misumi-ec.com/api/v1/log/
 ||misumi-ec.com/vcommon/common/js/karte.js
 ||mixi.net/static/js/build/mixi-analysis
@@ -2354,7 +2336,6 @@
 ||mmcdn.com/events/
 ||mmopixel.com/fuiy/
 ||monster-strike.com/assets/scripts/tracking.js
-||monster.com/visitor/tracking-v11.js
 ||motorsport.com/pageinfo/stat/
 ||movavi.com/proxysss/index.php
 ||movetv.com/sa-events
@@ -2613,7 +2594,6 @@
 ||prometeo-media-service.com/assets/pixel.gif
 ||proporn.com/ajax/log/
 ||psprices.com/staticfiles/build/frontend_psprices_js_analytics_ts.*.js
-||psychcentral.com/api/drivers/
 ||pubgifs.com/pixel.gif
 ||publicwww.com/mtm/mtm.js
 ||pullandbear.com/integration/zenit/events/hit
