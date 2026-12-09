@@ -51,7 +51,7 @@ RE_DNS = re.compile(r'^\|\|([A-Za-z0-9*.-]+)\^$')
 # 顶级域名
 RE_DNS_URL = re.compile(r'^\|\|(?:[A-Za-z0-9.-]+\.)+(?!com\b|net\b|org\b|cn\b)(?:/[^\s\|]*)?')
 # 特殊域名
-RE_DNS_UCM1 = re.compile(r'^\|\|[a-z]?\d')
+RE_DNS_UCM1 = re.compile(r'^\|\|[a-z]?[*\d]')
 RE_DNS_UCM2 = re.compile(r'^\|\|[a-z][-.*\d]')
 RE_DNS_UCM3 = re.compile(r'^\|\|[a-z]+\d+[a-z]')
 RE_DNS_UCM4 = re.compile(r'^\|\|([a-z]+[.-])+\d+[.-]')
