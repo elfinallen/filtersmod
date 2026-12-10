@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-09 09:32:03 UTC
-! Total Rules: 1600
+! Last Updated: 2026-12-10 02:21:46 UTC
+! Total Rules: 1602
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1122,6 +1122,8 @@
 ||myvidster.com/ads/
 ||mzhhdn.com/hongbao.jpg
 ||nairaland.com/vertipics/
+||namepros.com/js/np/advertising.js
+||namepros.com/js/npts/npads/
 ||natgeomedia.com/js/ads-parallax.
 ||naughtyblog.org/wp-content/images/k2s/
 ||nbegame.com/nbeos/*.jpg
