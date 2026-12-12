@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-10 02:21:48 UTC
-! Total Rules: 3402
+! Last Updated: 2026-12-12 01:16:10 UTC
+! Total Rules: 3397
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -257,7 +257,6 @@
 /conversion_async.js
 /cookies/render?
 /count.php?
-/counter-js.php
 /counter.cgi?
 /counter2.gif?
 /counter?id=
@@ -396,6 +395,7 @@
 /googlesitekit-events-
 /googletag.js
 /googletrack.js
+/grumi-ip.js
 /gs.gif?
 /gs/ccm/collect?
 /gscounters.
@@ -489,6 +489,7 @@
 /json/count?
 /kameleoon.js
 /kameleoon/script.js
+/kenticoactivitylogger/logger.js
 /koko-analytics-collect.php
 /koko-analytics/*/script.js
 /lasso-ga.
@@ -706,7 +707,6 @@
 /plow.lite.js
 /plugins/civic-science/js/pixel.js
 /plugins/discourse-fingerprint-
-/plugins/nsmg-tracking/*
 /plugins/tagging/*
 /plugins/visitors-traffic-
 /plugins/wp-rocket/assets/js/lcp-beacon.
@@ -760,7 +760,6 @@
 /rendertimingpixel.
 /rest/analytics/*
 /rest/high/api/cogitoergosum
-/rmkt/collect/*
 /rollbar.js
 /rollbar.min.js
 /roverimp/*
@@ -994,7 +993,6 @@
 /v.gif?
 /v.gif?t=
 /v1/adn/visit|
-/v1/care/engagement/ux/bundle.js?
 /v1/rgstr?k=client-
 /v1/tracker.js
 /v2/pv-data?
@@ -1238,13 +1236,10 @@
 ||arttrk.com/pixel/
 ||asadcdn.com/bt^
 ||asadcdn.com/flairfire/
-||asaptickets.com/tracker/
 ||asistanaliz.com/api/hit/
 ||askanydifference.com/beardeddragon/gilamonster.js
-||assemblymag.com/4f8s/
 ||asset*.coupangcdn.com/customjs/mycoupang/fingerprint2/
 ||assets*.msn.com/bundles/*/nativeadstemplates.*.js
-||astroved.com/avdatavault/
 ||at_w_atexxpressdata-c3a3188a23.exxpress.at^
 ||atgsvcs.com/js/atgsvcs.js
 ||ati-host.net/hit.xiti?s=
@@ -1632,7 +1627,6 @@
 ||duolingo.com/api/1/sync/batch
 ||dutchie.com/telemetry|
 ||dxlive.com/js/dtrace.js
-||dynamicyield.com/uia?
 ||eadaily.com/tools/calc_news_stat.php
 ||easeus.com/default/js/adsystem/
 ||easeus.com/default/js/aff_buy_tracking.js
@@ -1665,7 +1659,10 @@
 ||ekitan.com/common/ek-tracker/
 ||electricbikes.com/api/ad-impressions
 ||electricbikes.com/api/ad-stats
+||electroverse.com/*/script.js
+||electroverse.com/api/z|
 ||electroverse.com/view/insights/script.js
+||electroverse.com/view/speed-insights/script.js
 ||eletrogate.com/_events/
 ||elitepvpers.com/epvplytics.
 ||emrldco.com/collect
@@ -1875,7 +1872,6 @@
 ||goodreads.com/logging
 ||goodreads.com/metrics_logging_batched
 ||goodreads.com/report_metric
-||goodreads.com/track/
 ||google-analtyics.com/analytics.js
 ||google.com/ads/measurement/
 ||google.com/apis/gpf_metrics?
@@ -2141,6 +2137,7 @@
 ||kimonix.com/analytics/
 ||kinja.com/api/analytics/
 ||kiss*.com/wp-content/themes/decibel/audio/audio-analytics.js
+||kissandfly.com/benu/
 ||kitbag.com/api/track|
 ||kitco.com/api/cms-proxy?
 ||kiwisizing.com/api/log
@@ -2173,7 +2170,6 @@
 ||lastpass.com/lpapi/content/pixels
 ||lastpass.com/m.php/loadanalytics2
 ||lastpass.com/m.php/proxy_tracker
-||ldlc.com/v4px/js/ldlcmachine.js
 ||ldplayer.net/api/visitor-signal|
 ||leadpages.net/*/tracking.js
 ||leakgallery.com/api/lg/
@@ -2361,7 +2357,6 @@
 ||multporn.net/modules/statistics/statistics.php
 ||muragon.com/js/normal/gtag-event.js
 ||musescore.com/components/data?
-||musescore.com/score/stats/
 ||musically.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics
 ||mxmkitchen.com/in/pcl/track.php
 ||myanimelist.net/static/logging.html
@@ -2929,7 +2924,6 @@
 ||taboola.com/gtm/
 ||taggstar.com^*/taggstar.min.js
 ||tagsd.com/newserving/tracking_id.php^
-||tailscale.com/api/rudderstack-proxy/
 ||talkingdata.com^*/sdk_release.js
 ||tamgrt.com^*&pixel_version=
 ||tamindir.com/cdn-cgi/pe/bag2?r[]=
@@ -3165,6 +3159,7 @@
 ||usnews.com/static/esi/usn-geo.json
 ||uta-net.com/res/banner_count_js.php
 ||uta-net.com/res/getreco.php
+||vacationrenter.com/cdl1/
 ||valueresearchonline.com/assets/js/gtag.js
 ||vantastic-foods.com/dlyx/tms.js
 ||vecer.com/js/remp.js
