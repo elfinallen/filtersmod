@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-12 01:16:10 UTC
-! Total Rules: 3397
+! Last Updated: 2026-12-12 23:46:12 UTC
+! Total Rules: 3395
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -489,7 +489,6 @@
 /json/count?
 /kameleoon.js
 /kameleoon/script.js
-/kenticoactivitylogger/logger.js
 /koko-analytics-collect.php
 /koko-analytics/*/script.js
 /lasso-ga.
@@ -504,6 +503,7 @@
 /log.gif?
 /log.php?*http
 /log.php?id
+/log/analytics
 /log/client/messages
 /log/collect/*
 /log/error?
@@ -556,6 +556,7 @@
 /mendelstats.
 /metric/?mid=
 /metric/?wid=
+/metric/collector|
 /metrica/sp.js
 /metrics/log-
 /metrics/rum
@@ -713,7 +714,6 @@
 /plugins/wp-rocket/assets/js/wpr-beacon.
 /pmc-google-universal-analytics/*
 /pmfastclick.min.js
-/post-views-counter-pro/js/frontend.js
 /posthog-recorder.js
 /posthog/ingest/*
 /pr.php?
@@ -781,7 +781,7 @@
 /sayac.html
 /sayacff.html
 /scribd_events?
-/script.outbound-links.pageview-props.js
+/script.outbound-links.pageview-props.
 /script.tagged-events.js
 /script.tagged-events.outbound-links.js
 /scripts/sdk/everflow.js
@@ -819,7 +819,6 @@
 /shopifycloud/storefront/assets/shop_events_listener-*.js
 /showcounter.
 /showhits.php?
-/shreddit/perfmetrics
 /si-tracking.
 /sig/1?domain=
 /simpleeulerian.
@@ -829,6 +828,7 @@
 /smartpixel.
 /smarttag-prod.js
 /smarttag.js
+/smarttag/smarttag-
 /smarttag_prod.js
 /smetrics.*/b/ss/*
 /smetrics.*/id?
@@ -1772,7 +1772,6 @@
 ||flipboard.com/usage?
 ||flipkart.com/api/3/data/collector/
 ||flipkart.net/*/*/tracker/
-||flipp.com/beacons
 ||flixcar.com/*/tracking/
 ||flixtrz.com/api/analytics/watch-event|
 ||flowgpt.com/*/track|
@@ -2423,7 +2422,6 @@
 ||nordvpn.com/static/trackersruntimescript.
 ||nosto.com/analytics/
 ||note.com/api/v*/trackings/
-||note.com/api/v3/trackings/
 ||nsandi.com/sites/all/themes/nsandi/js/webtrends_multitrack.js
 ||ntunhs.net/js/tracker.js
 ||nuance.com/tagserver/incrementality/onevent
