@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-12 23:46:09 UTC
-! Total Rules: 1560
+! Last Updated: 2026-12-13 12:06:54 UTC
+! Total Rules: 1539
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -26,6 +26,7 @@
 /ads/get-ads-by-zones/?zones%
 /ads/targeted|
 /ads?client=
+/ads?param=
 /ads?zone=
 /ads?zone_id=
 /adsadclient
@@ -66,7 +67,6 @@
 /cb/cb.xb.js?v=
 /clicktotal/clicktotal.js
 /cm-pop-up-banners-
-/cms-gg.js
 /cnki/js/addetail1124.js
 /code/https-v2.js?uid=
 /code/mypop.asp?
@@ -188,7 +188,6 @@
 /partner/gg_sogou.html
 /partytown/partytown-sw.js
 /paypic/*
-/pc/tpl/baibaipc/js/*
 /pcgg/*.js
 /pcswf/pcswf.js
 /piaofu.js
@@ -355,7 +354,6 @@
 ||baidu.com/buy/ad/home
 ||baidu.com/fanyiapp/image/wise_banner_
 ||baidu.com/gamebox?
-||baidu.com/img/iknow/wenku*85.
 ||baidu.com/ndwkasp/
 ||baidu.com/newspage/api/getadsdata?
 ||baidu.com/newspage/api/getmobads?
@@ -376,7 +374,6 @@
 ||bccnsoft.com/aac/
 ||bceapp.com/jj/1716mid.js
 ||bcebos.com/ad/
-||bdcde.com/js/s*.js
 ||bdimg.com/static/m-question-new/widget/ad-union-
 ||bdstatic.com/static/article/widget/left-promo/
 ||bdstatic.com/static/searchresult/widget/pagedisordertip/
@@ -389,7 +386,6 @@
 ||beareyes.com.cn/2/cat/js/*_right
 ||beeg.com/gtg/
 ||beforeitsnews.com/img/banner
-||beiwo888.com/runtime/js/
 ||bejson.com/static/la.
 ||bendibao.com*/tuangou.gif
 ||bestsexpositions.com/pictures/2022/07/bigger-dick-*.gif
@@ -554,9 +550,7 @@
 ||dajiazhao.com/login/reg.js
 ||dalao.net/ggcj/ads.
 ||dalao.net/lunbo/lbgj.
-||dalipan.com/api/taobao
 ||dangdang.com/adall.
-||daqiso.com/ggbl/
 ||daweijita.com/201*ad.
 ||daysou.com/images/huaweicloud.png
 ||dbw.cn/eap/js/db/dbwad_
@@ -632,7 +626,6 @@
 ||dzmanga.com/s/page_runtime_v5.js
 ||easou.com/brandimage/ad/
 ||eastday.com/assets/js/resources/detail/
-||eastday.com/gg_channel.html
 ||eastday.com/jrdftt/static/javascript/ad/ecommercead.
 ||eastday.com/jscss/v4/js/lib/dspload.js
 ||eastday.com/jsfile/kuaiya_
@@ -737,7 +730,6 @@
 ||gamcore.com/z0mb24.js
 ||gamecopyworld.com/ddd/
 ||gamefy.cn/cookiead.php
-||gameinformer.com/async-load/block?block_plugin_id=gi5_ads_content_article_
 ||gamemale.com/static/js/valida.js
 ||gamersky.com/common/tg/
 ||gamersky.com/g/gamerskyflash.js
@@ -772,7 +764,6 @@
 ||girls-games.org/bnr/
 ||gk99.com/static/js/a-d-sys.js
 ||gmbbk.com/bbsgmbbk/
-||gmbbk.com/fb.js
 ||gmbbku.com/img/top.js
 ||gmbuluo.net/js/
 ||gongshe99.com/d/js/gongshe/gsw
@@ -878,7 +869,6 @@
 ||huya.com*/cache1min.
 ||hybase.com/ckjs/
 ||hybase.com/images/hysq99.png
-||hznzcn.com/moban/youxiajiao.js
 ||ibaotu.com/revision/js/ad/
 ||ibradome.com/interstitial-ad.js^
 ||iceporn.com/player_right_ntv_
@@ -886,7 +876,6 @@
 ||icnkr.com/cnkradv/
 ||icnkr.com/data/attachment/portal/
 ||ieforex.com/r/cms/www/red/red2/images/*0.
-||ifeng.com/a_if/
 ||ifeng.com/relateshare?
 ||ifeng.com/showcode?
 ||ifeng.com/ssi-incs/
@@ -938,7 +927,6 @@
 ||iqilu.com/static_files/zones/
 ||iqiyi.com/*/ad/*/feature_feed_ad?
 ||iqnew.com/d/js/m/thea
-||iqshw.com/d/js/m/thea
 ||isso.com.cn/club/adv
 ||it610.com/views/front/js/special/
 ||itbulu.com/banner/
@@ -1105,13 +1093,11 @@
 ||news.cn/imgad/
 ||newsbreak.com/api/ads?
 ||newyx.net^*/down_yd.js
-||nfmovies.com/pic/tu/banner
 ||nfmovies.com/static/*.jpg
 ||nfuwow.com/static/nfuwow/source/front/new/images/
 ||niepo.net/api/arrayid/analytics.
 ||nongjitong.com/adm/
 ||novelcool.com/files/js/auto_ads.js
-||nrl.com/siteassets/sponsorship/
 ||nrl.com^*/sponsors/
 ||ntdtv.com/assets/themes/ntd/js/article_ads.js
 ||nude-gals.com/images^
@@ -1152,12 +1138,12 @@
 ||pconline.com.cn/js/ivy.js
 ||peacocktv.com/intadsvod/ads.json
 ||peacocktv.com/intpsfvod/pub/
+||peekvids.com/ads/
 ||people.com.cn/adv/
 ||perlmaven.com/img/*0x2
 ||pexels.com/*/api/v3/getty-media/
 ||pexels.com^*/sponsored-media/
 ||pharmnet.com.cn/cnbanner/
-||pharmnet.com.cn/js/float_div.js
 ||phb123.com/skin/js/tongji.js
 ||pianyuan.org/zfb.
 ||piaoliang.com/js/gg.js
@@ -1179,7 +1165,6 @@
 ||playzip.com/static/js/abcd.js
 ||plibcdn.com/templates/base_master/js/jquery.shows2.min.js
 ||porndiff.com/api/vixee/
-||porndoe.com/wp-contents/channel?
 ||pornone.com/js/combined.js
 ||pornpapa.com/extension/
 ||pornpaw.com/never.js
@@ -1208,7 +1193,6 @@
 ||qk6.org/file/script/
 ||qq.com/coral/ads
 ||qq.com/livemsg?
-||qq.com/minivideo_v1/vd/res/enttencentvideo.xml
 ||qq.com/mp/cps_product_info?
 ||qq.com/nodeapi/api/ads
 ||qq.com/pc/batch_get_ads
@@ -1224,7 +1208,6 @@
 ||qunar.com/vataframe/b.html?
 ||quora.com/ads/
 ||qvpublish.com/imp.
-||qwblog.cn/localfile/20200612230036.gif
 ||qzhyc.com.cn/g.
 ||rainpat.com/content/1360x55/
 ||rainpat.com/scripts/jquery.superslide.
@@ -1274,7 +1257,6 @@
 ||shui5.cn^*/ima/gg
 ||shulihua.net/js/gzlishi468google.js
 ||shuowan.com/public/shuo/20160119/569dafddd13be.jpg
-||shushenge.com/js/bc
 ||sina.cn/check?
 ||sina.cn/cm/sinaads_
 ||sina.com.cn/activity/promotion?
@@ -1287,7 +1269,6 @@
 ||sinaimg.cn/finance/qihuofarm/
 ||sinaimg.cn/finance/zwy/sidead_
 ||sinaimg.cn/unipro/
-||sinajs.cn/t4/apps/publicity/static/wbad.js
 ||skeimg.com/i/*.gif
 ||sleazyneasy.com/contents/images-container/*.gif
 ||slickdeals.net/ad-stats/
@@ -1297,7 +1278,6 @@
 ||so.com/recomm/simi?
 ||so.com/resource/js/mod/detail/business.
 ||so.com^*baike/ads?
-||sobaigu.com/images/server_tourist.jpg
 ||sodu2020.com/js/ppc.js
 ||sogou.com/html/ext/agentsdk.js
 ||sohu.com/adgtr/
@@ -1307,7 +1287,6 @@
 ||sojson.com/ps/list.
 ||sojson.com/ui/images/upyun
 ||somanhua.com/smh/
-||sonichits.com/tf.php
 ||soundcloud.com/audio-ads?
 ||southmoney.com/page/pc/
 ||spankbang.com/api/*?ad_zone=
@@ -1363,6 +1342,7 @@
 ||tineye.com/api/v1/keyword_search/
 ||titan007.com/js/indexshow.
 ||titsintops.com/phpbb2/nb/
+||titulky.com/myban
 ||tktube.com/adlib/
 ||tongquet.com/f.
 ||tongquet.com/t/b.
@@ -1392,6 +1372,7 @@
 ||twkan.com/js/otherad
 ||txxx.com/api/input.php?
 ||ty121.cn/iaa/
+||tzfdc.com/fdcsell/
 ||uaa.com/js/dxj.
 ||uadforum.com/community/images/ua_ads/
 ||uc129.com/images/top_hjsj.jpg
@@ -1504,14 +1485,12 @@
 ||yaokanwx.com/tongji/
 ||yaoyl.com/js/ds.js
 ||yastatic.net/pcode/adfox/header-bidding.js
-||yccz.net/xml/
 ||ydgal.com/axfile/
 ||ydss.cn/test.www.jdpay.com
 ||ydstatic.com/dsp_website/
 ||yefu365.com/rebo/function.js
 ||yehaobo5.com/js/
 ||yesky.com/s?z=
-||yidengfe.com/launches/01/yd.png
 ||yigujin.cn/img/abc/
 ||yimg.com/aaq/benji/benji-
 ||yimg.com/dy/ads/readmo.js
