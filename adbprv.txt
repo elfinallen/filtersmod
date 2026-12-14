@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-13 12:06:57 UTC
-! Total Rules: 3391
+! Last Updated: 2026-12-14 06:09:34 UTC
+! Total Rules: 3394
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -140,6 +140,7 @@
 /b/stats?
 /ba_tracking.js
 /baidustatistics.js
+/baker?dtstmp=
 /base/es6/bundle.js
 /batch/1/oe/*
 /bbtstats/*
@@ -161,6 +162,7 @@
 /blank.gif?*%
 /blank.gif?*&
 /bloomreach.js
+/boost-pfs-analytics-custom.js
 /boost-sd-analytic.js
 /bootstrap/metrics.js
 /bpix.bmp?b=
@@ -365,11 +367,9 @@
 /funnel-builder/assets/live/js/tracks.min.js
 /g/collect?
 /ga-events.js
-/ga/yap.js
 /ga2.js
 /ga_helper.js
 /gaaddons.js
-/gaevents.js
 /gapro.js
 /gatag.js
 /gc?refurl=
@@ -670,6 +670,7 @@
 /pixel-events.js
 /pixel-manager.js?
 /pixel-page.html
+/pixel-tracker.js
 /pixel-tracking.
 /pixel.*/track/*
 /pixel.cgi?
@@ -1068,6 +1069,7 @@
 /wpm/strict/app/web-pixel
 /wpm@*/web-pixel-
 /writelog.js
+/ws-tracking.js
 /wt-connect-pixel/carts/init?
 /wt?p=
 /wtid.js
@@ -2057,6 +2059,7 @@
 ||inq.com^*/onevent?_
 ||inshokuten.com/accesstracking/
 ||insider.com/chunks/scripts/datadog-
+||instabridge.com/i3ex/
 ||instadp.com/track
 ||instagram.com/ajax/bz
 ||instagram.com/ajax/qm/?

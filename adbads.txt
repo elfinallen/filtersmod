@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-13 12:06:54 UTC
-! Total Rules: 1539
+! Last Updated: 2026-12-14 06:09:31 UTC
+! Total Rules: 1524
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -89,7 +89,6 @@
 /dynamic-pop-comb.min.js
 /dzwww/ad_dzw_inner.js
 /emwappopads/*
-/ettoday/gemini/*
 /fdjdjghrut_tt.js
 /float_r.js
 /floatad2.
@@ -329,7 +328,6 @@
 ||apiimg.com/huaer/xiahe.
 ||apsgo.com/assets/js/union.
 ||apsgo.com/go/
-||arhfoundation.org/adscode.js
 ||arkadiumhosted.com/advertisement/
 ||ashemaletube.com/ast/b/
 ||ashemaletube.com/ast/bbb/
@@ -371,7 +369,6 @@
 ||banzhu33333.net/js/html
 ||bavei.com/img/*.png
 ||bbc.com/ngas/latest/dotcom-ads.js
-||bccnsoft.com/aac/
 ||bceapp.com/jj/1716mid.js
 ||bcebos.com/ad/
 ||bdimg.com/static/m-question-new/widget/ad-union-
@@ -396,7 +393,6 @@
 ||bianzhirensheng.com/img/bianzhiji.jpg
 ||biblehub.com/botmenu
 ||biketo.com/d/file/p/
-||bilibilijj.com/image/right_bottom.gif
 ||bing.com/adsfetch
 ||bing.com/adsfetch?
 ||bing.com/api/*/mediation/clientauction
@@ -409,7 +405,6 @@
 ||bjcathay.com/s?z=
 ||bjxty88.com/js/foot.js
 ||bkill.com/css/js/*top
-||bkjia.com/bkjia/js/art_rightad
 ||bkjia.com/bkjia/js/banner
 ||boluomao1.com/public/
 ||bootcss.com/assets/js/and
@@ -523,7 +518,6 @@
 ||cp121.com/js2/
 ||cpmstar.com/cached/
 ||cpmstar.com/view.aspx
-||cqvip.com/viewserver/viewad
 ||cr173.com/js/
 ||cr173.com/show/
 ||cr173.com/skinb/
@@ -576,7 +570,6 @@
 ||dingdangsheji.com^*/%e7%94%bb%e6%9d%bf-
 ||dinggling.com/gmifr_lei.
 ||dio66.net/images/*.gif
-||dio99.com/images/*.gif
 ||dioimg.net/images/*.gif
 ||distrowatch.com/images/cpxtu/
 ||distrowatch.com/images/k/
@@ -622,7 +615,6 @@
 ||dytt.com/pc.js
 ||dytt.com^*yb.js
 ||dytt8.net/js3/
-||dz19.net/addimg/
 ||dzmanga.com/s/page_runtime_v5.js
 ||easou.com/brandimage/ad/
 ||eastday.com/assets/js/resources/detail/
@@ -702,7 +694,6 @@
 ||firefoxchina.cn/chome_*.html
 ||firefoxchina.cn/chome_pmt_
 ||firefoxchina.cn/img/201912/7_5de5c6289dd340.png
-||firefoxchina.cn^*49560.
 ||fishki.net/code?
 ||fjlqqc.com/common/api/v1.0/slot-code/
 ||fkf5.com/public/js/static.js
@@ -826,7 +817,6 @@
 ||head4.net/ad_
 ||heimalesssinpad.com/overroll/
 ||hellporno.com/_a_xb/
-||hentaicdn.com/cdn/beta/ourdream-socialbar.js
 ||hentaifox.com/js/slider.js
 ||hentaivideos.net/imp/
 ||hexun.com*/hx_news/hx_news_finalpage.js
@@ -920,7 +910,6 @@
 ||investing.com/jp.php
 ||iocoder.cn/alert/js/alert.js
 ||ip138.com/banana/
-||ip138.com/banner/
 ||iqilu.com/getzone.php
 ||iqilu.com/static_files/multiads/
 ||iqilu.com/static_files/richmedia/
@@ -999,7 +988,6 @@
 ||kanjiantu.com/images/*.gif
 ||kaotic.com/templates/*/static/player/video.js/videojs-vast-
 ||kayege.org/js/
-||kdou.com/ad_js.php?adid=
 ||kekenet.com/images/*980
 ||kick.com/datazoom/*/datazoom.js
 ||kmh001.com/images/ad/
@@ -1072,7 +1060,6 @@
 ||mydrivers.com/www/gg_
 ||mydrivers.com^*728_90.
 ||mylust.com/*.jsx
-||mylust.com/092-
 ||mylust.com/assets/script.js^
 ||mylust.com/b/
 ||myqcloud.com/ad/
@@ -1177,7 +1164,6 @@
 ||primevideo.com/cdp/getvideoads
 ||proginn.com/cms/10000/
 ||projectorcentral.com/*?bid=
-||prologuedrivers.com/js/california/dist/adshieldedgecacheabexp.*.js
 ||ps123.net/myfile/
 ||pubjav.com/jav-popup.
 ||putaoys.com/static/js/acb1.js
@@ -1422,7 +1408,6 @@
 ||weibo.cn/status/banner?
 ||weibo.com/ajax/feed/gettipsad?
 ||weiyun.com/cgi-bin/tianshu_get?position=4&
-||wendangku.net/js/common.js
 ||wenku8.net/js/
 ||wenshushu.cn/ap/ad|
 ||westca.com/server/
@@ -1474,6 +1459,7 @@
 ||xpaja.net/views/images/ads/
 ||xpcha.com/js/notice.js
 ||xqishen.com^*/0
+||xqishen.com^*/1
 ||xstt5.com/skin/v3/js/dibu.js
 ||xuzhi.net/uploadfile/poster/960x50.jpg
 ||xvideos.com/zoneload/
@@ -1482,7 +1468,6 @@
 ||yahoo.com/smartbanner/
 ||yalingba.com/ggtxjs/
 ||yandex.com/ads/system/context.js
-||yaokanwx.com/tongji/
 ||yaoyl.com/js/ds.js
 ||yastatic.net/pcode/adfox/header-bidding.js
 ||ydgal.com/axfile/
@@ -1493,6 +1478,7 @@
 ||yesky.com/s?z=
 ||yigujin.cn/img/abc/
 ||yimg.com/aaq/benji/benji-
+||yimg.com/dy/ads/native.js
 ||yimg.com/dy/ads/readmo.js
 ||yimg.com/nn/lib/*/advertisement
 ||yingshizxw.com/js/tc/
@@ -1500,7 +1486,6 @@
 ||yjcf360.com/ad.
 ||youku.com/dress/
 ||youporn.com/_xa/ads
-||youth.cn/images/public_
 ||youtube.com/pagead/
 ||youtube.com/youtubei/v1/player/ad_break
 ||ytbbs.com/images/index/
