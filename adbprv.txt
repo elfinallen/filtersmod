@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-14 06:09:34 UTC
-! Total Rules: 3394
+! Last Updated: 2026-12-15 04:38:14 UTC
+! Total Rules: 3395
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -2165,6 +2165,7 @@
 ||kt.com/js/json/*_loguse_html.js
 ||kucoin.com/_api/polar/frontend/web_events/
 ||laftel.net/twitter-pixel.js
+||laravel-news.com/a/script.js
 ||lastminute.com/s/hdp/hotel-details/api/metrics
 ||lastpass.com/lpapi/content/pixels
 ||lastpass.com/m.php/loadanalytics2
@@ -2536,7 +2537,6 @@
 ||piano_log.kingsoft.jp^
 ||pics-view.com/ad-track
 ||pikapod.net/script.js
-||pimpbunny.com/.bunny-shield/bd/bunnyprint.js
 ||pinkoi.com/_log/
 ||pinnacle.com/ru/?btag=
 ||pinterest.com/*/contextlogresource/
@@ -3139,6 +3139,7 @@
 ||unpkg.com/analytics-plugin-trackable
 ||unpkg.com/web-vitals
 ||unsplash.com/nabc^
+||unykmultiasset.com/metricas/
 ||upi.com/story/stat/
 ||uploadfox.net/events/
 ||uplusmvno.com/script/addpopcorn.js
