@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-15 04:38:12 UTC
-! Total Rules: 1509
+! Last Updated: 2026-12-16 03:31:33 UTC
+! Total Rules: 1507
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -11,6 +11,8 @@
 /ad-shiele/e/*
 /ad?count=
 /ad_display.php?ad_pos=
+/ad_pos=
+/ad_position=
 /ad_unified_access?
 /adaptive_components.ashx?type=ads&
 /adcg/*
@@ -207,7 +209,6 @@
 /runtime/js/300_300.js
 /runtime/js/90_m.js
 /runtime/js/960_90.js
-/runtime/js/footer-m.js
 /runtime/js/fumeiti.
 /runtime/js/top960.js
 /s/s/js/i-top.js?v=
@@ -219,6 +220,7 @@
 /s/s/supc.php
 /s/su.php?t=
 /sbar.json?key=
+/scrollgg_index.js
 /search/tsc.php?ses=
 /shangvsnhfbrq220923.js
 /shehuik618cn/images/ds.js
@@ -255,6 +257,7 @@
 /uploadfile/ad/*
 /uploads/setting/ad/*
 /ut.js?cb=
+/vast.php?*&idzone=
 /vast.php?*&tags=exoxvideostargetting
 /vast?spot=*xh_spot_id
 /view/image/ngps1.gif
@@ -406,6 +409,7 @@
 ||boyfriendtv.com/ads/
 ||boyfriendtv.com/bftv/b/
 ||boyfriendtv.com/bftv/bgg/
+||boyfriendtv.com/bftv/paysite/
 ||bpimg.com/4851/19f7543667f26682.jpg
 ||bqg5678.com/static/jquery.
 ||bqiapp.com/api/config/ad?
@@ -598,7 +602,6 @@
 ||dufile.com/jsa/
 ||dunnung.com/wp-content/uploads/*/*/*.gif
 ||duo*.top/runtime/js/psdata.js
-||duouoo.com/vss/right-ssd.js
 ||dwstatic.com^*/p/livetip/
 ||dy2018.com/js/tj.js
 ||dy2018.com/js17/
@@ -641,7 +644,6 @@
 ||electricbikes.com/api/ad-banners
 ||emoney.cn/www/officalwebstatic/js/slidead.js
 ||empirenovel.com/po.js
-||en8848.com.cn/js/lianxi.js
 ||eol.cn/e_busi/
 ||eol.cn/images/*1000-
 ||eol.cn/js/global/jquery_ads.js
@@ -685,7 +687,6 @@
 ||filmibeat.com/scripts/videos/*-videos/scroll-ad.php
 ||firefoxchina.cn/chome_*.html
 ||firefoxchina.cn/chome_pmt_
-||firefoxchina.cn/img/201912/7_5de5c6289dd340.png
 ||fishki.net/code?
 ||fjlqqc.com/common/api/v1.0/slot-code/
 ||fkxs.net/tops/
@@ -801,11 +802,11 @@
 ||hc360.com/images/14826/289x90.jpg
 ||hc360.com/js/build/source/widgets/flowbao/flowbao.js
 ||hc360.com/list/iframe_end_textadv.shtml
-||hc360.com/security/201409/201409021830024990.jpg
 ||hdslb.com/js/core-v5/picment.
 ||head4.net/ad_
 ||heimalesssinpad.com/overroll/
 ||hellporno.com/_a_xb/
+||hen0.com/js/commontj01.js
 ||hentaifox.com/js/slider.js
 ||hentaivideos.net/imp/
 ||hexun.com*/hx_news/hx_news_finalpage.js
@@ -957,6 +958,7 @@
 ||joemonster.org/build/js/prebid_*.js
 ||jrjimg.cn/ad/
 ||jrjimg.cn/common/foot/wxxcxtg.js
+||jrmianban.com/img/images/g-g/
 ||jsdelivr.net/gh/diyibanzhu/
 ||jsdelivr.net/gh/interactiveadvertisingbureau/
 ||jsdelivr.net/gh/prebid/
@@ -1049,6 +1051,7 @@
 ||mylust.com/*.jsx
 ||mylust.com/assets/script.js^
 ||mylust.com/b/
+||mylust.com/static/js/initsite.min.js
 ||myqcloud.com/ad/
 ||mysteel.com/ads/
 ||mysteelcdn.com/common/*/js/img_ad.
@@ -1106,7 +1109,6 @@
 ||pbstck.com/kleanads-prebid/
 ||pcauto.com.cn/forum/fz/hots/
 ||pcauto.com.cn/zt/halfprice/
-||pcgames.com.cn/g/
 ||pcguide.com/wp-content/plugins/redefined-ads/
 ||pchome.net/flow.php
 ||pconline.com.cn/_hux_/
@@ -1168,12 +1170,10 @@
 ||qq.com/coral/ads
 ||qq.com/livemsg?
 ||qq.com/mp/cps_product_info?
-||qq.com/nodeapi/api/ads
 ||qq.com/pc/batch_get_ads
 ||qq.com/static/web/websites/newsplugin/ssp_ad_
 ||qqtn.com/js/downinfo-
 ||qqtn.com/skin/know/
-||qqxiazai.com/index.*adver&
 ||qrz.com/ads/
 ||qsptv.com/tpl/newstyle/js/extension.js
 ||quebecormedia.com/*/lib/cheezwhiz/*index.js
@@ -1209,7 +1209,6 @@
 ||savefrom.net/build/js/chunk~popup
 ||sax*.sina.
 ||scanwp.net/js/exit-popup.js
-||scatxxxporn.com/static/images/banners/
 ||sciencenet.cn/field/js/news.
 ||sciencenet.cn/html/js/n
 ||scriptcat.org/api/*/advertise?
@@ -1264,6 +1263,7 @@
 ||somanhua.com/smh/
 ||soundcloud.com/audio-ads?
 ||southmoney.com/page/pc/
+||southmoney.com^*/inc/
 ||spankbang.com/api/*?ad_zone=
 ||spankbang.com/official/serve_
 ||speedtest.cn/api/v2/show
@@ -1365,6 +1365,7 @@
 ||vansky.com/agdg/homegg/
 ||vansky.com/agdg/middle/
 ||vansky.com/agdg/vans/adv
+||variflight.com/carnoc/ad/
 ||vidcrunch.com/api/adserver/
 ||videojj.com/api/v1/plat_tags?
 ||videojj.com/flash/bin/vjj_config.xml
@@ -1422,7 +1423,6 @@
 ||xdf.cn/v4/js/leyus/
 ||xghylt.com/api.php?mod=ad&adid=
 ||xgroovy.com/bid?
-||xgroovy.com/nfxdnud7xv5abih9/
 ||xgroovy.com/static/js/initsite.min.js
 ||xhaccess.com^*/vast?
 ||xhamster.com*/vast?
@@ -1461,14 +1461,12 @@
 ||ydgal.com/axfile/
 ||ydss.cn/test.www.jdpay.com
 ||ydstatic.com/dsp_website/
-||yehaobo5.com/js/
 ||yesky.com/s?z=
 ||yigujin.cn/img/abc/
 ||yimg.com/aaq/benji/benji-
 ||yimg.com/dy/ads/native.js
 ||yimg.com/dy/ads/readmo.js
 ||yimg.com/nn/lib/*/advertisement
-||yingshizxw.com/js/tc/
 ||yiparts.com/chance.php?aid=
 ||yjcf360.com/ad.
 ||youku.com/dress/

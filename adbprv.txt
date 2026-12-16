@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-15 04:38:14 UTC
-! Total Rules: 3395
+! Last Updated: 2026-12-16 03:31:36 UTC
+! Total Rules: 3405
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -822,6 +822,7 @@
 /si-tracking.
 /sig/1?domain=
 /simpleeulerian.
+/sitecatalyst/tracking.
 /sk-park.php?pid=
 /smart-pixel.min.js
 /smartpixel-1.js
@@ -834,6 +835,7 @@
 /smi/fp.min.js
 /smile_elasticsuitetracker/js/tracking.min.js
 /snowplow.js
+/social-pixels-adobe.min.js
 /solid.gif?z=
 /sp-2.0.0-dm-0.1.min.js
 /spacer.gif?
@@ -1033,6 +1035,7 @@
 /wix-engage-visitors-
 /wmxtracker.js
 /woocommerce-analytics/*
+/woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
@@ -1159,6 +1162,7 @@
 ||aliyuncs.com/r.png
 ||alljapanesepass.com/ascripts/gcu.js
 ||alljapanesepass.com/rstat
+||allkeyshop.com/analytics/
 ||allure.com/hotzones/src/pixelpropagate.js
 ||alteregomedia.org/files/js/gtags.js
 ||amazon.com*/record-impressions?
@@ -1201,6 +1205,7 @@
 ||animegratis.net/js/layout-signal.js
 ||animember.net/js/access.js
 ||anizmplayer.com/gmetrics/
+||anker.com/metrics?
 ||anyelse.com/stat^
 ||aol.com/ping?
 ||aol.com/track/
@@ -1495,6 +1500,7 @@
 ||connatix.com/tr/
 ||connatix.com^*/pixel?
 ||connecteam.com/bi/api/reporthit/
+||conservativebrief.com/18ep/
 ||construction21.org/ga.js
 ||contx.net/collect.js
 ||contx.net/ingest/res/i/collect
@@ -2003,7 +2009,6 @@
 ||hukuki.net/analyticsjs.js
 ||hulu.com/metricsconfig
 ||hushforms.com/visitorid?
-||iadvize.com/collector/
 ||iboysoft.com/js/track.js
 ||iceporn.net/ajax/log/
 ||idealo.com/*webtrekk
@@ -2375,6 +2380,7 @@
 ||narkive.com/ajax/telemv2?
 ||narto-drama.com/presence/heartbeat
 ||nate.com/stat/
+||nationalpost.com/wp-content/client-mu-plugins/pmd-ads/build/js/frontend/pmd-admiral.js
 ||nature.com/platform/track/
 ||naver.com/jackpotlog/
 ||naver.com/mcollector/
@@ -2397,6 +2403,8 @@
 ||netflix.com^*/homepageping?
 ||netkeiba.com/*/ndtracker/
 ||netquattro.com/stats/
+||neuralanalog.com/fb-capi/
+||neuralanalog.com/ph/
 ||news-postseven.com/wp-content/common/visitdata.js
 ||news.cn/webdig.js
 ||newsbreak.com/_api/stat/
@@ -2633,6 +2641,7 @@
 ||rakuten-static.com/com/rat/
 ||ralphs.com/resources/*/collect?
 ||ranker.com/api/px
+||ranker.com/api/tr?
 ||rapidspike.com/rum/
 ||ratteb.com/js.
 ||rawpixel.com/external/gtag.js
@@ -3180,6 +3189,7 @@
 ||vimeo.com/add/
 ||vimeocdn.com/add/player-stats?beacon=
 ||vimeocdn.com/ga/
+||vimeos.net/js/xvs-live-analytics.js
 ||viously.com/*/mt?
 ||virtualearth.net/webservices/v*/loggingservice/loggingservice.svc/log?entry=
 ||visahq.com/scripts/tracking_script/
