@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-16 03:31:33 UTC
-! Total Rules: 1507
+! Last Updated: 2026-12-16 18:42:16 UTC
+! Total Rules: 1508
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -333,6 +333,7 @@
 ||aspku.com/z/
 ||asuracomic.net/api/ads/
 ||atyun.com/wp-content/themes/xmag/js/ad.js
+||autoblog.com/.api/admiral
 ||autohome.com.cn/api/platformdata/getfinancebanner
 ||avjd014.com/*ad^
 ||avkuy.com/wp-content/uploads/*/*.webp
