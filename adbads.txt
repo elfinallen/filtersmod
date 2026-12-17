@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-17 04:57:54 UTC
-! Total Rules: 1491
+! Last Updated: 2026-12-17 14:55:35 UTC
+! Total Rules: 1492
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -270,6 +270,7 @@
 /webadvert.php?ad_name=
 /wp-content/plugins/ad-inserter/js/ai-functions.min.js
 /wp-content/plugins/eazy-ad-unblocker/*
+/wp-content/plugins/host-links-manager/assets/hlm-ads.js^
 /wp-content/plugins/jet-blocker-anti-ad-blocker-detector/*
 /wp-content/uploads/2026/*/rvpasteref300.png
 /wp-content/uploads/useful_banner_manager_banners/*

@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-17 04:57:58 UTC
-! Total Rules: 3405
+! Last Updated: 2026-12-17 14:55:39 UTC
+! Total Rules: 3406
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -70,6 +70,7 @@
 /analytics/smarttag-
 /analytics/tracking.js
 /analytics?ver=*&visitor_id=
+/analyticsjs.js
 /analyticstracking.js
 /antanalysis.min.js
 /apc/trans.gif?
@@ -364,7 +365,6 @@
 /friendbuy.min.js
 /frontend-gtag.min.js
 /frontend-metrics^
-/funnel-builder/assets/live/js/tracks.min.js
 /g/collect?
 /ga-events.js
 /ga2.js
@@ -372,6 +372,7 @@
 /gaaddons.js
 /gapro.js
 /gatag.js
+/gatrack.js
 /gc?refurl=
 /gciaf/prod/*-gciaf-standard
 /gemius.js
@@ -605,7 +606,6 @@
 /oa-tracking?
 /oas_analytics.js
 /official-facebook-pixel/js/facebook_signal.js
-/omgpixel_validation_osp.json?
 /omniture/visitorapi.
 /omniture_tracking.
 /onetag/*
@@ -650,6 +650,7 @@
 /ph-tracking-1.2.js
 /phenomtrack.min.js
 /phoenixgoogleanalytics.min.js
+/php-stats.js
 /piano-analytics.js
 /piano/engagement
 /pincttracking.js
@@ -759,6 +760,7 @@
 /relevanceapi/visitorinfo
 /remote-weblab-triggers/*
 /rendertimingpixel.
+/report-error?msg=
 /rest/analytics/*
 /rest/high/api/cogitoergosum
 /rollbar.js
@@ -798,7 +800,6 @@
 /sentry-browser.min.js
 /sentry/bundle.min.js
 /seo/pagestat/*
-/service_worker/6al0/sw.js
 /set_tracking.js
 /sfdc/networktracking.js
 /sfp/universal_analytics.min.
@@ -811,7 +812,6 @@
 /shinystat_
 /shopify-boomerang-
 /shopify-datalayer-minified.js
-/shopify/fec/produce|
 /shopify_stats.js
 /shopifycloud/media-analytics/v*/analytics.js
 /shopifycloud/perf-kit/shopify-perf-kit-*.min.js
@@ -926,6 +926,7 @@
 /track/capture.aspx?
 /track/impression?
 /track/impressions?
+/track/open.php?
 /track/pageviews/*
 /track/pixel.php
 /track/statistic/*
@@ -1012,7 +1013,6 @@
 /visitorapi.js
 /visitorcountry.svc/*
 /visitoridentification.js
-/vstat.php
 /w.gif?
 /watch.*.js?key=*&kw=*&refer=
 /web-pixel-*/pixel.modern.js
@@ -1037,6 +1037,7 @@
 /woocommerce-analytics/*
 /woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
+/wp-content/pa-t.js^
 /wp-content/plugins/advanced-ads-tracking/*
 /wp-content/plugins/affiliate-wp/assets/js/tracking.min.js
 /wp-content/plugins/asmb-tracking/*
@@ -1340,7 +1341,6 @@
 ||blog-rss.com/track/
 ||blogmura.com/js/*/gtag-event-
 ||bloombergbusiness.com/horizon/track
-||bloomreach.com/js/brweb.min.js
 ||bmscdn.com/m6/scripts/libs/bms-analytics.js
 ||bnesim.com/js/trackers.js
 ||bol.com/tracking/*.gif
@@ -1764,7 +1764,8 @@
 ||feedify.net/thirdparty/json/track/
 ||fenerbahce.org/cmsapi/webanalytics/
 ||fernomius.com/event/
-||figma.com/api/figment-proxy/
+||figma.com/api/figment-proxy/monitor
+||figma.com/api/figment-proxy/user-support?
 ||figma.com/api/web_logger/
 ||filmzie.com/api/v*/analytics/
 ||findgaytube.com/analytics.js
@@ -1976,12 +1977,12 @@
 ||hondacarsrockhill.com/pixall/pix-ddc-fp.min.js
 ||hopper.com/api/v0/tracking/event
 ||horizont.net/stats/
+||hostelworld.com/metrics/
 ||hotels.com/api/bucketing/v1/evaluateexperimentsandlog
 ||hotels.com/api/uisprime/track
 ||hotels.com/cl/*.gif?
 ||hotels.com/cl/2x2.json
 ||hotels.com/egcs/v2/collect
-||hotels.com/tagging-client
 ||hotels.com/taps/v*/impr?
 ||hotels.com/taps/v*/pageview?
 ||hotwire.com/api/*/logging/
@@ -2107,7 +2108,6 @@
 ||javynow.com/ajax/access.php
 ||jimdo.com/app/tracking/common/index/
 ||jins.com/*/ga.js
-||jolect.com/gohangout/log-proxy
 ||jolect.com/shopify-buyer-center/buyer/event/
 ||jolect.com/shopify-buyer-center/buyer/sg_event/
 ||jooble.org/spa-metrics
@@ -2722,6 +2722,7 @@
 ||safefileku.com/events.js
 ||sahibinden.com/ajax/counter
 ||salescs.com/liveagent/scripts/track.js
+||salesforce.com/beacon/
 ||salesloft.com/sl.js
 ||salesmanago.com/api/r.gif
 ||salesmartly.com/client/log/
