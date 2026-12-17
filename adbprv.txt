@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-17 14:55:39 UTC
-! Total Rules: 3406
+! Last Updated: 2026-12-17 20:22:15 UTC
+! Total Rules: 3407
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -3013,6 +3013,7 @@
 ||ticketmaster.com/logger/
 ||tidal.com/t|
 ||tieszhu.com/e.html
+||tiger-algebra.com/papi/vitals
 ||tiktok.com/api/*/web-cookie-privacy
 ||tiktok.com/api/ad/tiktok_web/banner/
 ||tiktok.com/aweme/*/report
