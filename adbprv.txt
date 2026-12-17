@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-16 18:42:20 UTC
-! Total Rules: 3404
+! Last Updated: 2026-12-17 04:57:58 UTC
+! Total Rules: 3405
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -1309,6 +1309,7 @@
 ||bendingspoonsapps.com/v4/web-events
 ||benent.net/nf/analysis/
 ||benricho.org/ad_tag/
+||benzinga.com/www/data_collector
 ||bershka.com/integration/zenit/events/hit
 ||bestbuy.com/~assets/bby/_js/ext/bbydyn/dyn_digital_gvp.js
 ||betteranime.net/js/ga-lite.min.js
