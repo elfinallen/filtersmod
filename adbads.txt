@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-18 04:22:11 UTC
-! Total Rules: 1477
+! Last Updated: 2026-12-18 14:45:36 UTC
+! Total Rules: 1480
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1292,6 +1292,7 @@
 ||titsintops.com/phpbb2/nb/
 ||titulky.com/myban
 ||tktube.com/adlib/
+||tonaletalk.com/js/california/dist/adshieldedgecacheabexp.ts.*.js
 ||tongquet.com/f.
 ||tongquet.com/t/b.
 ||toolbaz.com/assets/js/unblock.js
@@ -1334,6 +1335,7 @@
 ||unecne.com/wp-content/uploads/*ad-
 ||unpkg.com/videojs-vast-vpaid@
 ||upapi.net/pb/ex?w=*&uponit
+||upday.com/api/ads/
 ||vanpeople.com/gg/
 ||vansky.com/agdg/homegg/
 ||vansky.com/agdg/middle/
@@ -1344,6 +1346,7 @@
 ||videojj.com/flash/bin/vjj_config.xml
 ||videosection.com/adv-agent.php
 ||vidoomy.com/api/adserver/
+||vidstur.com/ads/preroll?
 ||viptube.com/player_right_ntv_
 ||vkspeed.com/player*/vast.js
 ||voc.com.cn/js/xc/
