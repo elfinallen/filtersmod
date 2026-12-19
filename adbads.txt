@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-19 04:16:50 UTC
-! Total Rules: 1450
+! Last Updated: 2026-12-19 13:54:25 UTC
+! Total Rules: 1451
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -418,6 +418,7 @@
 ||bt.cn/bbs/newsimg/
 ||btmulu.com/assets/*/ad02.gif
 ||btwuji.com/jsj1/
+||bxpway.org/player/jw8/vast.js
 ||bytravel.cn/images/cus/
 ||bytravel.cn/images/t/usa_250_120.gif
 ||bytravel.cn/js/b_
@@ -514,7 +515,6 @@
 ||criteo.com/delivery/retailmedia?
 ||criteo.net/design/
 ||csgola.com/public/img/lala/1.jpg
-||cszpra.com^*.gif
 ||ctfile.com/iz.php?
 ||ctrip.com/amd/*960x90.
 ||ctrip.com/domestic/tool/ajaxgetcptlist.ashx?advpositioncode=
@@ -864,6 +864,7 @@
 ||instagram.com/api/v*/injected_story_units/
 ||instant-gaming.com/affgames/
 ||instant-gaming.com/api/banner/partner/loader.js
+||instruno.com/public3/json/i/*.json
 ||intporn.com/js/siropu/
 ||invest-tracing.com/banners/
 ||investing.com/jp.php

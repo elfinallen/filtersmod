@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-19 04:16:54 UTC
-! Total Rules: 3406
+! Last Updated: 2026-12-19 13:54:27 UTC
+! Total Rules: 3396
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -351,6 +351,7 @@
 /fingerprint2.js
 /fingerprint2.min.js
 /fingerprint2.min.js^
+/fingerprint3.js
 /firebase-performance-standalone.js
 /flying-analytics/js/analytics.js
 /fp/check.js
@@ -524,7 +525,6 @@
 /log?format=
 /log?id=
 /log?method=
-/log?uuid=
 /log_amp_item_set?
 /log_h.jsp
 /log_interaction?
@@ -579,7 +579,6 @@
 /monitor/v1/log
 /monitor_analytic.js
 /monitor_browser/collect/*
-/monitor_web/collect?
 /monitor_web/settings/browser-settings?
 /mpel/mpel.js
 /mtc.js
@@ -618,7 +617,6 @@
 /opinionlab.js
 /optimizelyjs/*
 /otautoblock.js
-/otel/v1/logs
 /otel/v1/metrics
 /otel/v1/traces
 /otlp/traces
@@ -720,7 +718,6 @@
 /posthog/ingest/*
 /pr.php?
 /prgr-trk?
-/pro-analytics.
 /prod/dfm/g2i.min.js
 /prod/dfm/t8y9347t.min.js
 /providers/atlabel/load|
@@ -1034,7 +1031,6 @@
 /wf-beacon-
 /wix-engage-visitors-
 /wmxtracker.js
-/woocommerce-analytics/*
 /woocommerce-google-adwords-conversion-tracking-tag/*
 /wp-content/cache/busting/google-tracking/*
 /wp-content/pa-t.js^
@@ -1388,7 +1384,6 @@
 ||capterra.com/*/collector
 ||cardinalcommerce.com/prod/log
 ||cargurus.com/tr/
-||carrentals.com/tagging-client
 ||cars.com/ajax/activityloggingapi^
 ||cartseekite.com/cartxtrack
 ||catalogueau.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-*.js
@@ -1423,7 +1418,6 @@
 ||chatgpt.com/ces/v1/telemetry/
 ||chaturbate.com/api/adblocker/
 ||cheaptickets.com/cl/2x2.gif?
-||cheaptickets.com/tagging-client
 ||checkmal.com/_res/js/beusable.js
 ||checkmal.com/_res/js/naver.premiumlog.js
 ||chess.com/service/user-activity/chesscom.user_activity
@@ -1947,6 +1941,8 @@
 ||helloretail.com/serve/collect/
 ||helpshift.com/api/lib/2/events/
 ||helpshift.com/events/
+||hentaianimezone.com/cdn-cgi/rum
+||hentaianimezone.com/cdn-cgi/speculation
 ||hentaihd.net/wp-content/plugins/animehub-insights/assets/js/track.js
 ||hepsiburada.com/api/track
 ||hepsiburada.com/metrics/
@@ -1986,7 +1982,6 @@
 ||hotels.com/taps/v*/pageview?
 ||hotwire.com/api/*/logging/
 ||hotwire.com/api/datacapture/track
-||hotwire.com/tagging-client
 ||hotwire.com^*/1x1.gif?
 ||hotwire.com^*/evaluateexperimentsandlog
 ||hotwirestatic.com/*/comp/gtm/googletaganalytics.js
@@ -2447,7 +2442,6 @@
 ||oeksound.com/pl/api/event
 ||offer-link.com/collect-click.php
 ||office.net/*/web-vitals.*.js
-||offloop.org/_vid/v1/collect
 ||ohmynews.com/nws_web/common/js/googleanalytics
 ||ohmynews.com/nws_web/common/js/tagmanage
 ||olympics.com/ddna-event-router/
@@ -2481,7 +2475,6 @@
 ||orbitz.com/cl/data/bingpixels.json?
 ||orbitz.com/cl/data/typeahead_client_metrics.json
 ||orbitz.com/minify/client-logger-bundle-
-||orbitz.com/tagging-client
 ||orbitz.com^*/1x1.gif?
 ||orbitz.com^*/2x2.gif?
 ||orbitz.com^*/evaluateexperimentsandlog
@@ -3054,7 +3047,6 @@
 ||travelocity.com/cl/data/typeahead_client_metrics.json
 ||travelocity.com/minify/exp.core.channeltracking
 ||travelocity.com/minify/exp.core.tvlytracking
-||travelocity.com/tagging-client
 ||travelocity.com^*/1x1.gif?
 ||travelocity.com^*/2x2.gif?
 ||travelocity.com^*/evaluateexperimentsandlog
@@ -3214,7 +3206,6 @@
 ||vox.com/blaize/datalayer
 ||vox.com/sendeventdata
 ||voxmedia.com/beacon-min.js
-||vrbo.com/tagging-client
 ||vs4.com/impr.php
 ||vs4.com/impr.php?
 ||vuukle.com/bq-publish?
@@ -3361,7 +3352,6 @@
 ||youku.com/compvlog?
 ||youronlinechoices.com/css/images/pixel.png
 ||youronlinechoices.com/images/pixel.png
-||yourupload.com/jwe?
 ||youtube-nocookie.com/api/stats/atr?ns=
 ||youtube-nocookie.com/api/stats/qoe?
 ||youtube-nocookie.com/gen_204?
