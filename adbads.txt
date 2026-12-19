@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-18 20:22:22 UTC
-! Total Rules: 1480
+! Last Updated: 2026-12-19 04:16:50 UTC
+! Total Rules: 1450
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -21,7 +21,6 @@
 /adinfo?
 /adinfos?*&ane=pic1
 /adintrs/*
-/adplat/adplat_
 /adposid/*
 /adpuba/*
 /ads/acctid=
@@ -76,7 +75,6 @@
 /code/mypop.asp?
 /code/pccpcv.php
 /code/popjs.
-/conch/asset/js/atop.js
 /contents/images-banners/*
 /cpmshopads^
 /cpro/ui/*
@@ -166,15 +164,12 @@
 /js/tpolknm.js
 /js/wlfloat.js
 /js/xiaxuanfu.js
-/jun0120211112090740.
 /k960g90.
-/lapi/sign/phonegameapi/getinfo
 /lapi/sign/web/getinfo
 /live173/640320_
 /live173_*/46860.
 /macplus/ads/*
 /main/s?
-/mhw0/duniao/*
 /mmday/91porn_
 /mobile/mads.js
 /mobilegame/getroomapp?
@@ -235,7 +230,6 @@
 /skin/default/js/qbtr.js
 /sm/getcode?apikey=
 /smflow/get.*=gadcallback_
-/snigel-billboard.
 /source/plugin/drk_ledadv/*
 /spacedesc=
 /static/23wx/idd.js
@@ -378,7 +372,6 @@
 ||bdimg.com/static/m-question-new/widget/ad-union-
 ||bdstatic.com/static/article/widget/left-promo/
 ||bdstatic.com/static/searchresult/widget/pagedisordertip/
-||bdstatic.com^*/container/module/bottombanner/
 ||bdstatic.com^*/js/m.js
 ||bdstatic.com^*/mip-*ad
 ||bdstatic.com^*/plugins/every_cookie_
@@ -430,7 +423,6 @@
 ||bytravel.cn/js/b_
 ||bz*.com/js/cdn.
 ||bz*.net/js/cdn.js
-||bzhanyy.com^*.gif
 ||cai110.com/js/2
 ||caibaojian.com/d/uploads/*/atop-
 ||caixin.com/s?z=
@@ -535,7 +527,6 @@
 ||dabin69.com/data/attachment/portal/
 ||daily-sun.com/assets/images/banner/
 ||dailysabah.com/ajax/get-ads-ajax?
-||dajiazhao.com/login/reg.js
 ||dalao.net/ggcj/ads.
 ||dalao.net/lunbo/lbgj.
 ||dangdang.com/adall.
@@ -592,8 +583,8 @@
 ||downxia.com/dgjs/download.js
 ||dragon-guide.net/pic001/hezuo/
 ||dragon-guide.net/pic001/pic/shangcheng/
+||drtst.com/promo/banners/
 ||dshangyan.com/pc/advertising/
-||duba.com/baidu
 ||dufile.com/jsa/
 ||dunnung.com/wp-content/uploads/*/*/*.gif
 ||duo*.top/runtime/js/psdata.js
@@ -604,7 +595,6 @@
 ||dytt.com/pc.js
 ||dytt8.net/js3/
 ||dzmanga.com/s/page_runtime_v5.js
-||easou.com/brandimage/ad/
 ||eastday.com/assets/js/resources/detail/
 ||eastday.com/jscss/v4/js/lib/dspload.js
 ||eastday.com/k.js
@@ -672,6 +662,7 @@
 ||faxingw.cn/js/*0
 ||fcjav.com/jav-popup.
 ||fetlife.com/ads/
+||fh21.com.cn/partners/
 ||fhcmeiju.com/template/dyxs2/html/1.
 ||filehippo.com/prebid-client.js
 ||filehippo.com/revamp.js
@@ -691,7 +682,6 @@
 ||freshnewsasia.com/advertise/
 ||ft.com/a.html
 ||ftimg.net/s?z=
-||ftopx.com/isttf558550ef6e.js
 ||funnyjunk.com/site/js/extra/pre
 ||futbol24.com/kscms_asyncspc.php
 ||fwwang.cn/templets/fw/js/art
@@ -730,7 +720,6 @@
 ||gelbooru.com/extras/
 ||getitfree.cn/wp-content/plugins/anti-
 ||gg-led.com/uploadfile/uploadcompanylogo/*.gif
-||gg163.net/js/gg163ad.js
 ||girigirilove.com/upload/banner*.gif
 ||girigirilove.com^*/appconfigdata?key=adver_
 ||girls-games.org/bnr/
@@ -755,21 +744,16 @@
 ||gtimg.cn/mediastyle/event/20160306_music_live/img/skd.jpg
 ||gtimg.cn/music/photo_new/t053xd001001bzyx50ucrrk.
 ||gtimg.com/newsapp_ls/0/13971120264/0
-||gtimg.com/newsapp_ls/0/27161189/0
 ||gtimg.com/sports/000/
 ||gtimg.com/sports/000_ad/
 ||gtimg.com/sports/images/30090.jpg
-||gtimg.com/sports/qingyang/
 ||gtimg.com/www/mobi/js/app-bar-
 ||gtimg.com^*/ad/
-||gtimg.com^*/adv/
 ||gtpso.com/home/topsdk/getfavcoupitems
 ||guazimanhua.com/assets/reader/mobile*-ad.js
-||gucheng.com/gcwad/
 ||guhai.com.cn/ad/
 ||guoguoks.com/1.
 ||gywb.cn/cs_mulu/
-||gywb.cn/gggl/
 ||hackhome.com/js/*top.js
 ||hackhome.com/js/bhref.js
 ||hackhome.com/js/dright.js
@@ -862,9 +846,7 @@
 ||ifengimg.com^*/yingguang-
 ||igg-games.com/sw.js
 ||ign.com/s/js/zad.js
-||iid97.com/wp-content/cache/autoptimize/js/
 ||iiilab.com/sponsor
-||iis7.com/ys/css2018/ggw.js
 ||ikafan.com/upload/image/iqiyi_
 ||imdb.com/_json/getads/
 ||imeee.cn/da_html/bottom_960x90.html
@@ -959,7 +941,7 @@
 ||jxdown.com/statics/js/all.js
 ||jxnews.com.cn/first/js/home/index_ad
 ||jxnews.com.cn^*_ad_
-||kancloud.cn/ad/
+||jyfw.cn/nav/cf_
 ||kanjiantu.com/images/*.gif
 ||kaotic.com/templates/*/static/player/video.js/videojs-vast-
 ||kayege.org/js/
@@ -1103,16 +1085,13 @@
 ||pexels.com^*/sponsored-media/
 ||pharmnet.com.cn/cnbanner/
 ||phb123.com/skin/js/tongji.js
-||pianyuan.org/zfb.
 ||piaotia.com/scripts/read/style
-||picyq.com/index.php/home/run/get_ad/
 ||pierrebotton.com/global/
 ||pimpbunny.com/js/popunder-inject.js
 ||pimpbunny.com/static/v*/images/advertise/
 ||pingmeibang.com/zt/zx.jpg
 ||pingwest.com/api/news_ad
 ||pixfs.net/js/mib_falcon
-||pixfs.net/module/fullpage/dist/ad-full-page-enter-fly.
 ||pixfs.net/module/fullpage/dist/ad-full-page.
 ||pixlr.com/fad/
 ||pjtime.com/js/show_ad
@@ -1132,7 +1111,6 @@
 ||prettyvirgin.com/images/banners/
 ||primevideo.com/cdp/getvideoads
 ||proginn.com/cms/10000/
-||projectorcentral.com/*?bid=
 ||ps123.net/myfile/
 ||pubjav.com/jav-popup.
 ||qhimgs4.com/t01d8315ddb1a5adcce.gif
@@ -1147,6 +1125,7 @@
 ||qq.com/livemsg?
 ||qq.com/mp/cps_product_info?
 ||qq.com/pc/batch_get_ads
+||qq.com/playgame/videoweb/
 ||qq.com/static/web/websites/newsplugin/ssp_ad_
 ||qqtn.com/js/downinfo-
 ||qqtn.com/skin/know/
@@ -1200,11 +1179,8 @@
 ||sexyno1.com/mk-banner/
 ||shanhaimiwenlu.com/sh
 ||shaoxing.com.cn^*gg.
-||shbear.com^*/ad/
-||shewang.net/images/*/banner
 ||shouji.com.cn/static/v1/js/appinfo.js
 ||shui5.cn^*/ima/gg
-||shulihua.net/js/gzlishi468google.js
 ||shuowan.com/public/shuo/20160119/569dafddd13be.jpg
 ||sina.cn/check?
 ||sina.cn/cm/sinaads_
@@ -1234,7 +1210,6 @@
 ||sohu.com/interaction/get/
 ||sohu.com/mdevp/*-advert/
 ||sojson.com/ui/images/upyun
-||somanhua.com/smh/
 ||soundcloud.com/audio-ads?
 ||southmoney.com/page/pc/
 ||southmoney.com^*/inc/
@@ -1367,7 +1342,6 @@
 ||webkaka.com/ad/
 ||webkaka.com/info/script/articlead.js
 ||webkaka.com/script/cp.js
-||webkaka.com^*x50.
 ||wei2008.com/js/t_
 ||weibo.cn/status/banner?
 ||weibo.com/ajax/feed/gettipsad?
@@ -1388,7 +1362,6 @@
 ||wstx.com/api.php?mod=ad&
 ||wujinzy.com/images/ok.gif
 ||wuyunks.com/1.
-||xbiqugela.com/js/basisc.
 ||xbqg6.com/*.php
 ||xcafe.com/*.php
 ||xcafe.com/assets/script.js
@@ -1418,7 +1391,6 @@
 ||xmrc.com.cn/net/info/html/
 ||xnnews.com.cn/tpl/material/
 ||xonlines.com/upload/gg/
-||xp600.com/js/
 ||xpaja.net/views/images/ads/
 ||xpcha.com/js/notice.js
 ||xqishen.com^*/0
@@ -1475,11 +1447,9 @@
 ||zol.com.cn/adrs/
 ||zol.com.cn/js/ask/ask.js
 ||zongheng.com/upload/hzds/
-||zongheng.com/upload/recommend/game/
 ||zrblog.net*/gg/
 ||zshorte.net/js/full-page.js
 ||zzsky.com/images/a_d_
 ||zztxt.net/public/wapbiquge/js/static.js
 ||zzup.com/ad*.php
 ||zzup.com/ad.php
-||zzzyk.com/js/
