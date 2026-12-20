@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-20 03:58:40 UTC
-! Total Rules: 3398
+! Last Updated: 2026-12-20 14:08:33 UTC
+! Total Rules: 3402
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -241,6 +241,7 @@
 /cofinahits.js
 /cohesion-latest.min.js
 /cohesion-tpo.min.js
+/coinhive.min.js
 /collect-*/pageview|
 /collect.gif?
 /collect/metric|
@@ -618,6 +619,7 @@
 /opinionlab.js
 /optimizelyjs/*
 /otautoblock.js
+/otel/v1/logs
 /otel/v1/metrics
 /otel/v1/traces
 /otlp/traces
@@ -909,7 +911,6 @@
 /tr.gif?
 /tr/lp/intg.js
 /trace/record?
-/tracifyv2.js
 /track-the-click-public.js
 /track-visit?
 /track.gif?data=
@@ -1090,6 +1091,7 @@
 /zaius-min.js
 /zaius.gif?
 /zanox.js
+/zaraz/s.js
 /zhugeio.js
 /ztagtrackedevent/*
 /zz.gif?url=
@@ -1338,6 +1340,7 @@
 ||blogmura.com/js/*/gtag-event-
 ||bloombergbusiness.com/horizon/track
 ||bmscdn.com/m6/scripts/libs/bms-analytics.js
+||bmwblog.com/1mvdrufwopdv.js
 ||bnesim.com/js/trackers.js
 ||bol.com/tracking/*.gif
 ||booking.com/*/track^
@@ -1671,6 +1674,7 @@
 ||eneba.com/metrics/
 ||engadget.com/p.gif?
 ||engadget.com/ping
+||engagelab.com/ma-report/
 ||enuri.com/*/js/logtailfunc.js
 ||enuri.com/view/loginsert_
 ||episerver.net/ia.gif?r=
@@ -2575,6 +2579,7 @@
 ||pornozot.com/js/tracker.min.js
 ||porntube.com^*/track
 ||porzo.com/js/analytics
+||poshmark.com/trck/
 ||posthog.com/*/?retry_count
 ||postmates.com/_p/api/setrobotevents
 ||potensic.com/npublic/libs/widget/sensors/
@@ -2716,7 +2721,6 @@
 ||safefileku.com/events.js
 ||sahibinden.com/ajax/counter
 ||salescs.com/liveagent/scripts/track.js
-||salesforce.com/beacon/
 ||salesloft.com/sl.js
 ||salesmanago.com/api/r.gif
 ||salesmartly.com/client/log/
