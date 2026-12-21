@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-20 19:50:21 UTC
-! Total Rules: 1432
+! Last Updated: 2026-12-21 04:29:32 UTC
+! Total Rules: 1402
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -13,7 +13,6 @@
 /ad_display.php?ad_pos=
 /ad_pos=
 /ad_position=
-/ad_unified_access?
 /adaptive_components.ashx?type=ads&
 /adcg/*
 /addon/assets/common/gg.js
@@ -127,7 +126,6 @@
 /images/mobileads*.jpg
 /images/segucrwj*.gif
 /images/segucrwj*.jpg
-/images/sgcrwj*.gif
 /images/sgcrwj*.jpg
 /img/91/*_1280_
 /img/91/*_600.
@@ -223,7 +221,6 @@
 /search/tsc.php?ses=
 /shangvsnhfbrq220923.js
 /shehuik618cn/images/i.js
-/sinaloginreward2014_comment.
 /site=*/size=*/viewid=
 /site=*/viewid=*/size=
 /size=*/random=*/viewid=
@@ -311,7 +308,6 @@
 ||alicdn.com/g/mm/afp-cdn/js/
 ||alicdn.com/imgextra/*_!!823262290.
 ||alicdn.com/openad/dsp-front-booth/
-||aliyuncs.com/gg/
 ||alypw.com/zb_users/plugin/zf_tanchuang/
 ||amazon.com/aan/
 ||anime-suba.com/anime-suba/admin/imganadvertisement/
@@ -383,8 +379,6 @@
 ||bestsexpositions.com/pictures/2022/07/bigger-dick-*.gif
 ||bestvogue.com/fans/
 ||bf99.com/user/images/bg_blued.jpg
-||bian-min.com/javascript/a/detail.js
-||bianzhirensheng.com/img/bianzhiji.jpg
 ||biblehub.com/botmenu
 ||biketo.com/d/file/p/
 ||bing.com/adsfetch
@@ -399,7 +393,6 @@
 ||bjxty88.com/js/foot.js
 ||bkjia.com/bkjia/js/banner
 ||boluomao1.com/public/
-||bootcss.com/assets/js/and
 ||botcm.com/zhanqun/
 ||boyfriendtv.com/ads/
 ||boyfriendtv.com/bftv/b/
@@ -445,10 +438,8 @@
 ||chaturbate.com/creative/
 ||chaturbate.com/in/
 ||chazidian.com/czd_gg.js
-||chenjiayu.cn/gg.js
 ||china.com.cn*/ads_js/
 ||china.com.cn/2016ads/
-||china.com/media/images/58/
 ||chinabidding.cn/gys.ad/
 ||chinagadgetsreviews.com/wp-content/themes/cgr-cups/assets/ads.js
 ||chinaqking.com/images/newpage/jlw.jpg
@@ -456,7 +447,6 @@
 ||chinasexq.com/js/tpgg
 ||chinaxinge.com/gif3/
 ||chinaz.com/statics/images/tuan
-||chinaz.com/zt/hanyi/images/sanji.jpg
 ||chinaz.com^*_g/
 ||chinesetoday.cn/2017/ad/*.gif
 ||chnmoney.com/dfile/
@@ -555,7 +545,6 @@
 ||diyibanzhu*.com/js/cdn.
 ||dj97.com/api.php?mod=ad&
 ||djdedu.net/static/*.gif
-||djicdn.com/uploads/ad_image_file/
 ||dmzj.com/js/ad/
 ||dmzj1.com/js/ad/
 ||dnwx.com/pic_ad/
@@ -615,7 +604,6 @@
 ||eduuu.com/website/public_js/pc_aso.js
 ||eefcdn.com/promotion/module/module.
 ||eepw.com.cn/event/action/rightbd/microchip*.js
-||eepw.com.cn/pub/js/topfullscreen.js
 ||elecfans.com/skin-*/images/banner_ad
 ||elecfans.com/static/home_ad/
 ||elecfans.com/webapi/advertisement/
@@ -624,7 +612,6 @@
 ||eol.cn/e_busi/
 ||eol.cn/images/*1000-
 ||eol.cn/js/global/jquery_ads.js
-||eoof.net/piczone/qzgg
 ||eporner.com/cppb/
 ||eporner.com/dot/
 ||eporner.com/event.php
@@ -740,7 +727,6 @@
 ||gtimg.cn/music/photo_new/t053xd001001bzyx50ucrrk.
 ||gtimg.com/newsapp_ls/0/13971120264/0
 ||gtimg.com/sports/000/
-||gtimg.com/sports/000_ad/
 ||gtimg.com/sports/images/30090.jpg
 ||gtimg.com/www/mobi/js/app-bar-
 ||gtimg.com^*/ad/
@@ -804,8 +790,6 @@
 ||huanqiu.com/resource/js/base
 ||huanqiu.com/statics/*/dist/js/detected_block.js
 ||huarenjie.com/attachment/myfiles/
-||huavod.com/static/js/ntc.js
-||huavod.net/static/js/ntc.js
 ||humix.com/video.js
 ||huoche.net/images/pc/ad_
 ||hupu*.com/js/cdn.js
@@ -841,9 +825,7 @@
 ||iiilab.com/sponsor
 ||ikafan.com/upload/image/iqiyi_
 ||imdb.com/_json/getads/
-||imeee.cn/da_html/bottom_960x90.html
 ||imgbox.com/images/tpd.png
-||imgchili.net/media/top.gif
 ||imgtuku.com/images/20*.gif
 ||imgur.com/znq0lxp.gif
 ||imparteconocimientos.com/recursos/anti-adblocker.js
@@ -876,7 +858,6 @@
 ||ithome.com/file/js/win*china.js
 ||ithome.com/images/hongbao/
 ||itjsb.com/itjsbwx.jpg
-||itmsc.cn^*ad0
 ||itopdog.cn/itopdog/ad.js
 ||iupian.com/mstyle/js/topinfo.js
 ||iwarship.net/wowsdb/static/img/banner.png
@@ -911,7 +892,6 @@
 ||jitashe.org/template/jitashe/image/bc/3
 ||jizzberry.com/assets/f_load.js
 ||jizzberry.com/static/js/initsite.min.js
-||jjjxsw.com/js/common.
 ||jjwxc.net/jjpopup.php
 ||joemonster.org/build/js/prebid_*.js
 ||jrjimg.cn/ad/
@@ -1031,6 +1011,7 @@
 ||nfuwow.com/static/nfuwow/source/front/new/images/
 ||niepo.net/api/arrayid/analytics.
 ||nongjitong.com/adm/
+||nordstromrack.com/sponsoredads/
 ||novelcool.com/files/js/auto_ads.js
 ||nrl.com^*/sponsors/
 ||ntdtv.com/assets/themes/ntd/js/article_ads.js
@@ -1046,7 +1027,6 @@
 ||onegreen.net/myfile/
 ||onetvb.com/assets/javascripts/
 ||onx8.com/theme/tange/add/
-||oodcd.cn/pan/config/history.
 ||openapk.net/assets/affiliate-units.js
 ||opti-digital.com/js/presync.html
 ||optiklink.com/arlinablock.js
@@ -1076,7 +1056,6 @@
 ||pharmnet.com.cn/cnbanner/
 ||phb123.com/skin/js/tongji.js
 ||piaotia.com/scripts/read/style
-||pierrebotton.com/global/
 ||pimpbunny.com/js/popunder-inject.js
 ||pimpbunny.com/static/v*/images/advertise/
 ||pingmeibang.com/zt/zx.jpg
@@ -1090,6 +1069,7 @@
 ||plibcdn.com/templates/base_master/js/jquery.shows2.min.js
 ||porndiff.com/api/vixee/
 ||porndoe.com/views/footer/banners.html
+||porndoe.com/wp-contents/channel?
 ||pornone.com/js/combined.js
 ||pornpapa.com/extension/
 ||pornpaw.com/never.js
@@ -1167,7 +1147,6 @@
 ||sexyno1.com/mk-banner/
 ||shanhaimiwenlu.com/sh
 ||shaoxing.com.cn^*gg.
-||shouji.com.cn/static/v1/js/appinfo.js
 ||shui5.cn^*/ima/gg
 ||shuowan.com/public/shuo/20160119/569dafddd13be.jpg
 ||sina.cn/check?
@@ -1220,7 +1199,6 @@
 ||suning.com/cpc/getcpcsearchdatasrev?
 ||suning.com/getcpcdatas?
 ||sweeva.com/images/banner250.gif
-||symbaloo.com/static/banners/
 ||syri.net/marketing/a.php?
 ||szjjzs.com/js/d*.js
 ||sznews.com/s?z=
@@ -1305,7 +1283,6 @@
 ||videojj.com/api/v1/plat_tags?
 ||videojj.com/flash/bin/vjj_config.xml
 ||videosection.com/adv-agent.php
-||vidoomy.com/api/adserver/
 ||vidstur.com/ads/preroll?
 ||viptube.com/player_right_ntv_
 ||vkspeed.com/player*/vast.js
@@ -1325,7 +1302,6 @@
 ||webcamtests.com/myshowroom/view.php
 ||webkaka.com/ad/
 ||webkaka.com/script/cp.js
-||wei2008.com/js/t_
 ||weibo.cn/status/banner?
 ||weibo.com/ajax/feed/gettipsad?
 ||weiyun.com/cgi-bin/tianshu_get?position=4&
@@ -1342,10 +1318,7 @@
 ||wples.com/pc/common.js
 ||wsimg.com/parking-lander/
 ||wsj.com/asset/ace/ace.min.js
-||wstx.com/api.php?mod=ad&
-||wujinzy.com/images/ok.gif
 ||wuyunks.com/1.
-||xbqg6.com/*.php
 ||xcafe.com/*.php
 ||xcafe.com/assets/script.js
 ||xcar.com.cn/dsp/ad
@@ -1397,7 +1370,6 @@
 ||yimg.com/nn/lib/*/advertisement
 ||yiparts.com/chance.php?aid=
 ||yjcf360.com/ad.
-||youku.com/dress/
 ||youporn.com/_xa/ads
 ||youtube.com/pagead/
 ||youtube.com/youtubei/v1/player/ad_break
@@ -1428,10 +1400,8 @@
 ||zol-img.com.cn/detail/js/module/app-download-float/script.js
 ||zol.com.cn/adrs/
 ||zol.com.cn/js/ask/ask.js
-||zongheng.com/upload/hzds/
 ||zrblog.net*/gg/
 ||zshorte.net/js/full-page.js
-||zzsky.com/images/a_d_
 ||zztxt.net/public/wapbiquge/js/static.js
 ||zzup.com/ad*.php
 ||zzup.com/ad.php
