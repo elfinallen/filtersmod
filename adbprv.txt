@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-21 04:29:34 UTC
-! Total Rules: 3402
+! Last Updated: 2026-12-21 17:39:48 UTC
+! Total Rules: 3405
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -2016,6 +2016,7 @@
 ||idealo.net/*webtrekk
 ||ifeng.com/i?p=
 ||ifsagram*.com/vt_beacon.php
+||iheart.com/api/v3/playback/reporting
 ||iheart.com/events
 ||ikarishintou.com/js/outloging*.js
 ||ilikenews.com/core/modules/statistics/statistics.php
@@ -2107,8 +2108,6 @@
 ||javynow.com/ajax/access.php
 ||jimdo.com/app/tracking/common/index/
 ||jins.com/*/ga.js
-||jolect.com/shopify-buyer-center/buyer/event/
-||jolect.com/shopify-buyer-center/buyer/sg_event/
 ||jooble.org/spa-metrics
 ||journalreport.cn/mstatistics.js
 ||js*.cdn.applicationinsights.io/scripts/b/ai.3.gbl.min.js
@@ -2963,6 +2962,9 @@
 ||temu.com/api/adx/
 ||temu.com/api/adx/cm/pixel-xandr
 ||temu.com/api/faas-abtest-server/firefly-api/exp-config
+||tenbizt.com/w3v.gif?
+||tenbizt.com/w3v?
+||tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php
 ||tencentcs.com/structuredlog?
 ||tend-table.com/cgi-bin/weblog.dll
 ||terabox.com/abdr?
@@ -3076,6 +3078,7 @@
 ||trstx.org/stats/event
 ||trtarsiv.com/js/player/jwtracking.js
 ||trustaffs.com/api_ip_info.php?
+||trustarc.com/cap?
 ||trustarc.com/log?
 ||trustcommander.net/iab-tcfapi/
 ||trustpilot.com/stats/

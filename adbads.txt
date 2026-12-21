@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-21 04:29:32 UTC
-! Total Rules: 1402
+! Last Updated: 2026-12-21 17:39:44 UTC
+! Total Rules: 1407
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1026,6 +1026,7 @@
 ||olelive.com/v1/pub/index/anchor/check/pc/e?
 ||onegreen.net/myfile/
 ||onetvb.com/assets/javascripts/
+||onlymilfporn.com/static/js/breakingbad.js
 ||onx8.com/theme/tange/add/
 ||openapk.net/assets/affiliate-units.js
 ||opti-digital.com/js/presync.html
@@ -1065,6 +1066,7 @@
 ||pixlr.com/fad/
 ||pjtime.com/js/show_ad
 ||playgama.com/ads/
+||playhdporn.com/payperview/js/ppv-track.js
 ||playzip.com/static/js/abcd.js
 ||plibcdn.com/templates/base_master/js/jquery.shows2.min.js
 ||porndiff.com/api/vixee/
@@ -1178,6 +1180,8 @@
 ||sohu.com/mdevp/*-advert/
 ||sojson.com/ui/images/upyun
 ||soundcloud.com/audio-ads?
+||sourceforge.net/about/mobile_unit
+||sourceforge.net/about/sitetop
 ||southmoney.com/page/pc/
 ||southmoney.com^*/inc/
 ||spankbang.com/api/*?ad_zone=
@@ -1209,6 +1213,7 @@
 ||tcmap.com.cn/js/b_
 ||terabox.com/api/ad/
 ||tgb.cn/res/js/tgbgg/
+||thedailystar.net/sites/default/files/*_banner/index.html
 ||thefreedictionary.com/_/tr.ashx?
 ||thegay.com/static/da/
 ||thehentaiworld.com/fro_lo*.js
