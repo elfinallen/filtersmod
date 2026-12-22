@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-21 17:39:44 UTC
-! Total Rules: 1407
+! Last Updated: 2026-12-22 05:52:03 UTC
+! Total Rules: 1392
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -91,7 +91,6 @@
 /dzwww/ad_dzw_inner.js
 /emwappopads/*
 /fdjdjghrut_tt.js
-/float_r.js
 /floatad2.
 /frm_adv.aspx
 /fsjghgwyegh_f.js
@@ -180,7 +179,6 @@
 /ntes-ad-cloud.
 /nxst-advertising/dist/htlbid-advertising.min.js
 /p?zoneid=
-/pagecpv/*
 /partner-taboola-api-media-video/*
 /partner/gg_sogou.html
 /partytown/partytown-sw.js
@@ -283,13 +281,11 @@
 /xxgg/pppp.js
 /xxgg/xsggs.js
 /zpp/zpp4.js
-||actoys.net/js/beitou.js
 ||adminbuy.cn/images/
 ||adtonos.com/attc-*.min.js
 ||adult-sex-games.com/images/adult-games/
 ||adultvideocdn.com/assets/aigf/
 ||aiviy.com/assets/js/union.js
-||aiyangedu.com/static/cpt/pubuliu.
 ||aizhan.com/images/img/apicn.
 ||aizhan.com/imagesa/
 ||akuziti.com/tu/*.js
@@ -329,7 +325,6 @@
 ||asuracomic.net/api/ads/
 ||atyun.com/wp-content/themes/xmag/js/ad.js
 ||autoblog.com/.api/admiral
-||autohome.com.cn/api/platformdata/getfinancebanner
 ||avjd014.com/*ad^
 ||avkuy.com/wp-content/uploads/*/*.webp
 ||avn.com/server/
@@ -377,7 +372,6 @@
 ||bejson.com/static/la.
 ||bendibao.com*/tuangou.gif
 ||bestsexpositions.com/pictures/2022/07/bigger-dick-*.gif
-||bestvogue.com/fans/
 ||bf99.com/user/images/bg_blued.jpg
 ||biblehub.com/botmenu
 ||biketo.com/d/file/p/
@@ -449,7 +443,6 @@
 ||chinaz.com/statics/images/tuan
 ||chinaz.com^*_g/
 ||chinesetoday.cn/2017/ad/*.gif
-||chnmoney.com/dfile/
 ||chuapp.com/wp-content/picture/2017-08-14/59917b959139f.png
 ||chusan.com/js/m*_
 ||cidianwang.com/css/tj.
@@ -461,7 +454,6 @@
 ||cjn.cn^*/ad/
 ||ckxxbao.com/templets/default/js/wx.js
 ||cnblogs.com/blog/36987/201509/36987-20150913115252950-1736386654.jpg
-||cnblogs.com/group/c1-c2
 ||cnblogs.com/group/t2
 ||cnblogs.com/units/
 ||cnblogs.com^*/sidecolumnad?
@@ -537,7 +529,6 @@
 ||digitaloceanspaces.com^*-banner
 ||dingdangsheji.com^*/%e5%9b%be%e6%80%aa%e5%85%bd
 ||dingdangsheji.com^*/%e7%94%bb%e6%9d%bf-
-||dinggling.com/gmifr_lei.
 ||dioimg.net/images/*.gif
 ||distrowatch.com/images/cpxtu/
 ||distrowatch.com/images/k/
@@ -562,7 +553,6 @@
 ||douyucdn.cn/butterfly-java/*?width=1200&height=120&
 ||douyucdn.cn/front-publish/live-master/js/room/iconcardad_
 ||douyucdn.cn/japi/sign/web/getinfo
-||downhot.com/res/js/arc.js
 ||downvod.com/arlinablock.js
 ||downxia.com/dgjs/download.js
 ||dragon-guide.net/pic001/hezuo/
@@ -572,12 +562,12 @@
 ||dufile.com/jsa/
 ||dunnung.com/wp-content/uploads/*/*/*.gif
 ||duo*.top/runtime/js/psdata.js
-||dwstatic.com^*/p/livetip/
 ||dy2018.com/js/tj.js
 ||dy2018.com/js17/
 ||dy2018.com/jsdd/
 ||dytt.com/pc.js
 ||dytt8.net/js3/
+||dz19.net/addimg/
 ||dzmanga.com/s/page_runtime_v5.js
 ||eastday.com/assets/js/resources/detail/
 ||eastday.com/jscss/v4/js/lib/dspload.js
@@ -741,7 +731,6 @@
 ||haishuxs.com/js/
 ||haiyuer.com/didi
 ||hamropatro.com/images/rotating-ads/
-||hanjutvn.com/template/alifun/js/tmall/
 ||hao123.com/erjiapi/adv?
 ||hao5.net/images/*0-
 ||haobax.com/ad
@@ -822,7 +811,6 @@
 ||ifengimg.com^*/yingguang-
 ||igg-games.com/sw.js
 ||ign.com/s/js/zad.js
-||iiilab.com/sponsor
 ||ikafan.com/upload/image/iqiyi_
 ||imdb.com/_json/getads/
 ||imgbox.com/images/tpd.png
@@ -858,7 +846,6 @@
 ||ithome.com/file/js/win*china.js
 ||ithome.com/images/hongbao/
 ||itjsb.com/itjsbwx.jpg
-||itopdog.cn/itopdog/ad.js
 ||iupian.com/mstyle/js/topinfo.js
 ||iwarship.net/wowsdb/static/img/banner.png
 ||jamanetwork.com/ama/adtag
@@ -972,7 +959,6 @@
 ||momvids.com/player/html.php?aid=
 ||msstatic.com/huya/main/img/mc-recom_
 ||multporn.net/fern*_pen.js
-||mvcat.com/ad/
 ||mxzmz.com/js/
 ||myabandonware.com/media/img/pwn/
 ||myanimelist.net/c/img/
@@ -1085,11 +1071,9 @@
 ||proginn.com/cms/10000/
 ||ps123.net/myfile/
 ||pubjav.com/jav-popup.
-||qhimgs4.com/t01d8315ddb1a5adcce.gif
 ||qhnews.com/tupian/
 ||qiuw.com/static/xin-ad.js
 ||qixingquan.com/qxq-images/js/qxq_t.js
-||qiyipic.com/common/*/kehuzhuanqu
 ||qiyipic.com/common/*_alink
 ||qiyipic.com/zongyi/*banner01.jpg
 ||qizhihaotian.com^*.js
@@ -1345,6 +1329,7 @@
 ||xiaoxiaks.com/1.
 ||xiguasuwu.com/static/m.
 ||xinhuanet.com/s?
+||xinshijue6080.com/gg
 ||xizi.com/js/rotator.js
 ||xl720.com/tmp/
 ||xmoviesforyou.com/dist/js/popup.js
