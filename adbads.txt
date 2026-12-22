@@ -1,6 +1,6 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-22 05:52:03 UTC
+! Last Updated: 2026-12-22 15:37:31 UTC
 ! Total Rules: 1392
 ! Expires: 5 days
 /a/ipn/js/*
@@ -1219,7 +1219,6 @@
 ||titsintops.com/phpbb2/nb/
 ||titulky.com/myban
 ||tktube.com/adlib/
-||tonaletalk.com/js/california/dist/adshieldedgecacheabexp.ts.*.js
 ||tongquet.com/f.
 ||tongquet.com/t/b.
 ||toolbaz.com/assets/js/unblock.js
@@ -1297,6 +1296,7 @@
 ||wenku8.net/js/
 ||wenshushu.cn/ap/ad|
 ||westca.com/server/
+||westernjournal.com/_scrybr/v*/display/modals.json
 ||whnews.cn/wh_public/xuxu/
 ||wikihow.com/x/zscsucgm?
 ||winwin7.com/statics/js/pos_js/

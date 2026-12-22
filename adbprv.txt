@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-22 05:52:13 UTC
-! Total Rules: 3405
+! Last Updated: 2026-12-22 15:37:34 UTC
+! Total Rules: 3410
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -121,6 +121,7 @@
 /attpro/a?
 /autotrack.custom.js
 /autotrack.js
+/awpx_click.js
 /awstats.js
 /awstats_misc_tracker
 /awstats_misc_tracker.js
@@ -415,6 +416,7 @@
 /gtm.js?id=gtm-
 /gtm.min.js
 /gtm/gtm-
+/gtmetrics/*
 /gv-analytics/*
 /h.gif?
 /hawkeye.js
@@ -1008,6 +1010,7 @@
 /viewerimpressions?
 /views_tracking/*
 /visilabs.min.js
+/visit_log.js
 /visitor_info.js
 /visitorapi.js
 /visitorcountry.svc/*
@@ -1963,6 +1966,7 @@
 ||highwebmedia.com/cache/js/output.ed5f5a28fb27.js
 ||hindustantimes.com/cdp/user/ht
 ||hindustantimes.com/cdp/user/lm
+||hisarhospital.com/fdyr/
 ||history.com/editorial/vendor/adobe/
 ||hktvmall.com/_ui/desktop/common/js/uianalytics/
 ||hktvmall.com/_ui/shared/common/js/analytics/with-intersection-track.js
@@ -2034,6 +2038,7 @@
 ||imore.com/vite/assets/analytichandlers-*.js
 ||imore.com/vite/assets/newsletter/newsletteranalytics.*.js
 ||imp_track.zmaticoo.com^
+||incogni.com/fpomup/
 ||incognia.com/web/events/
 ||indeed.com/api/datadog-rum/?
 ||indeed.com/api/v0/initiallog?
@@ -2431,6 +2436,7 @@
 ||nordvpn.com/static/trackersruntimescript.
 ||nosto.com/analytics/
 ||note.com/api/v*/trackings/
+||note.com/api/v3/trackings/
 ||nsandi.com/sites/all/themes/nsandi/js/webtrends_multitrack.js
 ||ntunhs.net/js/tracker.js
 ||nuance.com/tagserver/incrementality/onevent
@@ -2677,6 +2683,7 @@
 ||remarkable.com/api/proxy/marker
 ||rent.com/api/analytics|
 ||rentecdirect.com/lib/rentec/analytics
+||researchgate.net/beacon/
 ||researchgate.net/track/
 ||reservationday.com/metrics/
 ||restaurantguru.com/ajax/logab
@@ -2764,7 +2771,6 @@
 ||sexyrealsexdolls.com/api/collect
 ||seyredelim.com/lib/ajax/track.php
 ||sezzle.com/v1/event/log
-||sfchronicle.com/api/client-logs
 ||sfgame.net/tracking_ggs.php
 ||sfstatic.net/build/js/basicmetricstracking.*.js
 ||sgvtribune.com/script.js
@@ -2984,7 +2990,6 @@
 ||theatlantic.com/assets/static/theatlantic/img/sherlock.gif?
 ||theautopian.com/content/plugins/jzl-core/core/tags/js/events.js
 ||theconversation.com/javascripts/lib/content_tracker_hook.js
-||thedailybeast.com/metrics/
 ||thefreedictionary.com/_/tr.ashx?
 ||thegamer.com/strpixel.png?
 ||thehackernews.com/ga/c
