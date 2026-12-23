@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-23 05:08:05 UTC
-! Total Rules: 1385
+! Last Updated: 2026-12-23 15:35:32 UTC
+! Total Rules: 1386
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -1297,6 +1297,7 @@
 ||wispbyte.com/client/scripts/wisp-cmp-bridge.js
 ||wodeshucheng5.com^*/1
 ||woozooo.com/img/*.js
+||wowroms.com/arkzup-modal/
 ||wp.com/static.shareasale.com/
 ||wples.com/pc/common.js
 ||wsimg.com/parking-lander/

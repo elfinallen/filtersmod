@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-23 05:08:10 UTC
-! Total Rules: 3410
+! Last Updated: 2026-12-23 15:35:36 UTC
+! Total Rules: 3402
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -790,7 +790,6 @@
 /script.tagged-events.js
 /script.tagged-events.outbound-links.js
 /scripts/sdk/everflow.js
-/scripts/track_visit.php?
 /secomapp.scripttag.js
 /send_ga4_params?
 /senddata?site=inpage
@@ -922,7 +921,6 @@
 /track.v2.js
 /track/?*&event=
 /track/?data=
-/track/?evt=
 /track/?verbose=
 /track/capture.aspx?
 /track/impression?
@@ -1001,7 +999,6 @@
 /v2/pv-data?
 /v4/metrics
 /vanillaanalytics/js/vendors/js.cookie.js
-/vendor/snowplow-
 /vglnk.js
 /video.counters.
 /video.counters.2.js?
@@ -1074,7 +1071,6 @@
 /wpm/strict/app/web-pixel
 /wpm@*/web-pixel-
 /writelog.js
-/wt-connect-pixel/carts/init?
 /wt?p=
 /wtid.js
 /wup?cid=
@@ -1121,7 +1117,6 @@
 ||adtonos.com/atr/*/px.gif
 ||adultvideotop.com/js/ga.js
 ||advgo.net/mushroom/
-||adweek.com/vx39/
 ||adyen.com/*/analytics/
 ||adyen.com/checkoutanalytics/
 ||adyen.com/checkoutshopper/images/analytics.png?
@@ -1693,7 +1688,6 @@
 ||espncdn.com/js/omniture/tracking.js
 ||esrtech.com/api/collect
 ||esrtech.com/web-pixels
-||estuary-data.com/ga4-identify
 ||etoyota.net/include/js/measurementbeacon.js
 ||etsy.com/api/*/ajax/public/cheddar|
 ||etsy.com/api/v*/ajax/public/bacon|
@@ -1909,7 +1903,6 @@
 ||gotolstoy.com/events/
 ||gowatchit.com/analytics.js
 ||gowatchit.com/events/*.gif?
-||gpupartner.com/57df8107ae016629/script.js
 ||grafana.net/collect/
 ||grammarly.com/api/tracking/
 ||gratis.com/ccstoreui/*/analytics/visitorsmetric
@@ -2014,6 +2007,8 @@
 ||hukuki.net/analyticsjs.js
 ||hulu.com/metricsconfig
 ||hushforms.com/visitorid?
+||iadvize.com/collector/
+||ibaotv.com/xhs/c.js^
 ||iboysoft.com/js/track.js
 ||iceporn.net/ajax/log/
 ||idealo.com/*webtrekk
@@ -2366,7 +2361,6 @@
 ||mtvnservices.com/metrics/
 ||multporn.net/modules/statistics/statistics.php
 ||muragon.com/js/normal/gtag-event.js
-||musescore.com/components/data?
 ||musically.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics
 ||mxmkitchen.com/in/pcl/track.php
 ||myanimelist.net/static/logging.html
@@ -2604,7 +2598,6 @@
 ||publicwww.com/mtm/mtm.js
 ||pullandbear.com/integration/zenit/events/hit
 ||puntodebreak.com/themes/sami/js/optimized/add_event_analytics_clic_mdba.js
-||pureinfotech.com/media/api/send
 ||purevpn.com/nm7sjdp/
 ||purpledotprice.com/api/*/track|
 ||px-cdn.net/b/
@@ -3083,7 +3076,6 @@
 ||trstx.org/stats/event
 ||trtarsiv.com/js/player/jwtracking.js
 ||trustaffs.com/api_ip_info.php?
-||trustarc.com/cap?
 ||trustarc.com/log?
 ||trustcommander.net/iab-tcfapi/
 ||trustpilot.com/stats/
