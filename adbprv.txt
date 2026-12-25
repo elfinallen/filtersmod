@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-25 15:30:51 UTC
-! Total Rules: 3405
+! Last Updated: 2026-12-25 21:09:33 UTC
+! Total Rules: 3407
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -2015,6 +2015,7 @@
 ||iceporn.net/ajax/log/
 ||idealo.com/*webtrekk
 ||idealo.net/*webtrekk
+||ifcmarkets.com/m59p/
 ||ifeng.com/i?p=
 ||ifsagram*.com/vt_beacon.php
 ||iheart.com/api/v3/playback/reporting
@@ -2852,6 +2853,7 @@
 ||soufun.com/stats/
 ||soundcloud.com/v*/events
 ||soundcore.com/metrics?
+||sourceforge.net/software/visit?
 ||southwest.com/di/swadc/beacon/
 ||southwindairlines.com/*/app.dto.telemetry.
 ||sovetnik.net/count
