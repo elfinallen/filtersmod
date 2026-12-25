@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-25 04:58:44 UTC
-! Total Rules: 3406
+! Last Updated: 2026-12-25 15:30:51 UTC
+! Total Rules: 3405
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -88,7 +88,6 @@
 /api/eventtracking/batchreport.json
 /api/metrics/collect
 /api/metrics/event
-/api/otlp/trace
 /api/pageview?
 /api/site/tracking-config/*
 /api/t/c|
@@ -173,7 +172,6 @@
 /bpix.bmp?b=
 /bpsma.js
 /brightcove/tracking/*
-/brightspot/analytics/*
 /brighttag-min.js
 /bsp-analytics.
 /bundle.tracing.min.js
@@ -1132,6 +1130,7 @@
 ||agronews.com/js/tagmanager
 ||aichaoxing.com/res/cx_stat.js
 ||airtable.com/internal/
+||airwallex.com/airtracker/
 ||aiv-delivery.net/*/trackingevents?
 ||aiv-delivery.net/events/
 ||aiv-delivery.net/v1/reportevent
