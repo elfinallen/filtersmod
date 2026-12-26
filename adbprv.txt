@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-25 21:09:33 UTC
-! Total Rules: 3407
+! Last Updated: 2026-12-26 04:56:53 UTC
+! Total Rules: 3408
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -1018,6 +1018,7 @@
 /web-pixel-shopify-app-pixel@
 /web-pixel-shopify-custom-pixel@
 /web-pixels@*/web-pixel-*/sandbox/modern/*
+/web-reports?context=
 /web-vitals-ga4.js
 /web-vitals-tracker.js
 /web-vitals-with-attribution.js
