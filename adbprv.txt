@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-26 04:56:53 UTC
-! Total Rules: 3408
+! Last Updated: 2026-12-26 14:44:16 UTC
+! Total Rules: 3410
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -41,6 +41,7 @@
 /akamai/*/mediaanalytics/mediaanalytics.min.js
 /alog.min.js
 /alog.mobile.min.js
+/amp-analytics-
 /amplitude-*-min.gz.js
 /analysis-logger/*
 /analysis/accesslog?
@@ -742,7 +743,6 @@
 /pvlog.js
 /px.gif?
 /px.js?ch=
-/px/?rand=
 /px?t=
 /qapcore.js
 /qlitics.js
@@ -799,6 +799,7 @@
 /sentry-browser.min.js
 /sentry/bundle.min.js
 /seo/pagestat/*
+/set_cookie?val=
 /set_tracking.js
 /sfdc/networktracking.js
 /sfp/universal_analytics.min.
@@ -866,7 +867,6 @@
 /stats/counterpage.
 /stats/footer.js
 /stats/pageview
-/stats/record_visit/*
 /stats/transp.bmp
 /statsig/rgstr?k=client-
 /statsna.js
@@ -926,7 +926,6 @@
 /track/impressions?
 /track/open.php?
 /track/pageviews/*
-/track/pixel.php
 /track/statistic/*
 /track?*&event=
 /track?_event=
@@ -1085,7 +1084,6 @@
 /yad_sortab_cetlog.js
 /yandex-metrica-watch/*
 /yandex-metrika.js
-/yofi-telemetry-prod.min.js
 /z.gif?
 /zaius-min.js
 /zaius.gif?
@@ -1295,6 +1293,7 @@
 ||basspro.com/*/track?
 ||basspro.com/api/*/analytics/
 ||bathandbodyworks.com/lsxlyya5/init.js
+||bathchannel.com
 ||bayshop.com/img/svg/track
 ||bazaarvoice.com^*/magpie.js
 ||bbc.com/ngas/latest/dotcom-analytics.js
@@ -2037,6 +2036,7 @@
 ||imore.com/vite/assets/analytichandlers-*.js
 ||imore.com/vite/assets/newsletter/newsletteranalytics.*.js
 ||imp_track.zmaticoo.com^
+||incogni.com/api/web-vitals
 ||incogni.com/fpomup/
 ||incognia.com/web/events/
 ||indeed.com/api/datadog-rum/?
@@ -2170,6 +2170,7 @@
 ||kroger.com/*/clickstream/
 ||kroger.com/clickstream/
 ||kroger.com/resources/*/collect
+||kron4.com/cvbtpurj/init.js
 ||kt.com/js/json/*_loguse_html.js
 ||kucoin.com/_api/polar/frontend/web_events/
 ||kurocore.com/analytics.js
@@ -2383,6 +2384,7 @@
 ||nanostatistics.net/api/event^
 ||narkive.com/ajax/telemv2?
 ||narto-drama.com/presence/heartbeat
+||nasubi-no-oniwa.com/daitai/measure.js
 ||nate.com/stat/
 ||nationalpost.com/wp-content/client-mu-plugins/pmd-ads/build/js/frontend/pmd-admiral.js
 ||nature.com/platform/track/
