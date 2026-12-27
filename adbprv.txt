@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-27 04:45:31 UTC
-! Total Rules: 3410
+! Last Updated: 2026-12-27 15:08:49 UTC
+! Total Rules: 3390
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -975,7 +975,6 @@
 /trckutil.min.js
 /trk.*/impression/*
 /trk.gif?
-/tynt.js
 /u.gif?
 /uedata?
 /uisprime/track
@@ -1074,6 +1073,7 @@
 /wtid.js
 /wup?cid=
 /wxhawkeye.js
+/x.com/scribe/ibis?
 /x.gif?
 /xgemius.js
 /xhr/api/v2/collector
@@ -1110,7 +1110,6 @@
 ||adobe.com/*/pdc_s_code.js
 ||adobe.com/*/s_code*.js
 ||adobe.com/experienceedge/*/collect?
-||adobe.com/gtg/
 ||adope.net/external/analytics.js
 ||adtonos.com/atr/*/px.gif
 ||adultvideotop.com/js/ga.js
@@ -1352,7 +1351,6 @@
 ||bootbarn.com/on/demandware.store/sites-bootbarn_us-site/default/googletagmanagerserver-getdatalayer
 ||box.com/data/ptm.gif/
 ||box.com/index.php?rm=box_gen204_batch_record
-||box.com/securemetric/
 ||boyplus.net/589n/
 ||brandcdn.com/pixel/
 ||brave.com/static-assets/js/analysis.js
@@ -1453,7 +1451,6 @@
 ||clickiocdn.com/utr/
 ||clixtell.com/track.js
 ||cloudconvert.com/js/ga.js
-||cloudflare.com/go9u/
 ||cloudfront.net*/sp.js|
 ||cloudfront.net/analytics.js
 ||cloudfront.net/ecmtr-*.js
@@ -1531,8 +1528,6 @@
 ||crunchyroll.com/versioned_assets/js/tracking^
 ||ctrmi.cn/t/
 ||cultofmac.com/presslabs.js
-||cursor.com/an/5nfopzqoic99q/
-||cursor.com/metrics/
 ||cvs.com/api/web/vitals/
 ||cvs.com/shop-assets/proxy/criteo^
 ||cycling74.com/web/matomo/
@@ -1922,7 +1917,6 @@
 ||gsvs.org/monitoring
 ||guazimanhua.com/assets/metrics/
 ||guc*-spclient.spotify.com/gabo-receiver-service/public/*/events
-||gumgum.com/wvxwa3jtwetcnjllzwu1mzizmtmzotywmdvmm2exmdfi/
 ||gutefrage.net/px.js
 ||haber365.com/hit?i=
 ||haber7.com/ad-ipmression-pixel/
@@ -2057,7 +2051,6 @@
 ||indianexpress.com/wp-content/themes/indianexpress/js/ie-events-all.js
 ||indianpornvideotube.com/incnt
 ||influ2.com/tracker?
-||infobae.com/metrics/
 ||infoq.com/metrics/
 ||infusionsoft.com/app/webtracking/gettrackingcode
 ||ingwb.com/*/ingwb-webtrekk
@@ -2199,8 +2192,6 @@
 ||letterboxd.com/sm_stats_bug.do
 ||levelaccess.net/analytics/
 ||lg-chatbot.com/chatbot/v*/api/client_logger
-||lg.com/m5vgrhz/
-||lg.com/t54xgrj/
 ||libcdnjs.com/api/event
 ||licdn.com/*.gif?rnd=
 ||licdn.com/*li.lms-analytics/
@@ -2262,7 +2253,6 @@
 ||lulus.com/api/tracking/events
 ||macys.com/eventswar/
 ||macys.com/tag_path/
-||mailchimp.com/metrics/
 ||maillist-manage.com/wa/actionlogger?
 ||majikichi.com/js/tracking.js
 ||makeship.com/ingest/*?compression=
@@ -2435,7 +2425,6 @@
 ||nofraud.com/js/device.js
 ||nordstrom.com/api/cupcake/
 ||nordvpn.com/static/trackersruntimescript.
-||nosto.com/analytics/
 ||note.com/api/v*/trackings/
 ||note.com/api/v3/trackings/
 ||nsandi.com/sites/all/themes/nsandi/js/webtrends_multitrack.js
@@ -2460,7 +2449,6 @@
 ||omr.com/reviews/gtm-
 ||onecount.net/onecount/oc_track/
 ||onesignal.com/api/v1/sync/
-||onesignal.com/f7by/
 ||onesignal.com/sdks/onesignalsdkworker
 ||onesignal.com/webpushanalytics
 ||onetwotrip.com/_api_misc/kismx/e^
@@ -2571,7 +2559,6 @@
 ||plutotv.net/measurements/
 ||pockettactics.com/cdn-cgi/trace
 ||poe.com/api/ping
-||poki.com/rmt/
 ||popularmechanics.com/_assets/oply/
 ||popularwidget.com/tracker/
 ||pornbest.org/site/stat?
@@ -2626,7 +2613,6 @@
 ||qq.com/stdlog
 ||qrplanet.com/mt/mt.php?
 ||quadpay.com/analytics/
-||qualified.com/packs/js/analytics-
 ||qualtrics.com/jfe/static/dist/c/adobe.
 ||qualtrics.com^*/metrics
 ||qualzz.com/assets/trackingscript/webtracking.js
@@ -2880,7 +2866,6 @@
 ||square-enix.com/common/templates/js/gtag/
 ||squarecdn.com/square-marketplace-js/chunk-analytics-vendors.js
 ||squarecdn.com/square-marketplace-js/chunk-analytics.js
-||squarespace.com/metrics/
 ||squareup.com/tracking.json
 ||ssgdfs.com/kr/common/getpageicfcd
 ||stackoverflow.com/gps/event
@@ -2934,7 +2919,6 @@
 ||symbaloo.com/static/banners/*/pwanalytics-*.js
 ||syteapi.com/et?
 ||syteapi.com/et?*name=
-||taboola.com/gtm/
 ||taggstar.com^*/taggstar.min.js
 ||tagsd.com/newserving/tracking_id.php^
 ||talkingdata.com^*/sdk_release.js
@@ -2954,7 +2938,6 @@
 ||tds.net/api/*/sendevents/
 ||teamtailor.com/pageview
 ||teamviewer.com/api/log/
-||techbarrista.com/api/event
 ||techcommall.com/backpg/add_visit_log.cm
 ||techcrunch.com/wp-json/wp/v*/tc_events
 ||technologynetworks.com/approvedguid/
@@ -2993,7 +2976,6 @@
 ||theconversation.com/javascripts/lib/content_tracker_hook.js
 ||thefreedictionary.com/_/tr.ashx?
 ||thegamer.com/strpixel.png?
-||thehackernews.com/ga/c
 ||thehackernews.com/ga4/c
 ||thehackernews.com/zscripts/
 ||thehealthy.com/wp-content/plugins/tmbi-amazon-affiliate/
@@ -3009,7 +2991,6 @@
 ||thespun.com/.api/admiral
 ||thethings.com/strpixel.png
 ||theurbanlist.com/assets/dist/autotrack.*.js
-||theverge.com/metrics/
 ||theverge.com/sendeventdata
 ||thewindowsclub.com/wp-content/themes/genesis/lib/js/skip-links.min.js
 ||threadloom.com/ga/
@@ -3309,7 +3290,6 @@
 ||xcafe.com/track/impression?
 ||xero.com/api/events/
 ||xfinity.com/event/
-||xfinity.com/metricsaw/
 ||xgaytube.com/stats.js
 ||xhamster.com/stats/
 ||xhcdn.com/js/*.track.min.js
