@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-27 20:26:42 UTC
-! Total Rules: 1272
+! Last Updated: 2026-12-28 05:10:52 UTC
+! Total Rules: 1255
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -174,10 +174,8 @@
 /partytown/partytown-sw.js
 /paypic/*
 /pcgg/*.js
-/pcswf/pcswf.js
 /piaofu.js
 /pic/ad/*
-/pic/tgad/*
 /player/html.php?aid=*&video_id=*&referer=
 /plugin.php?id=popad_7ree&
 /prebid-library.js
@@ -229,14 +227,12 @@
 /template/chiav/img/*.mp4
 /template/chiav/img/*.png
 /template/shoujigg/*
-/template/zsy_badian/js/stui_
 /templets/js/yala.js
 /tongji/ad.js
 /tops/fmt.js?v=
 /ttj?id=
 /u/_sponsor/*
 /uc123_no/*/index/js/activity.
-/uniontgm.cmb.
 /uploadfile/ad/*
 /ut.js?cb=
 /vast.php?*&idzone=
@@ -336,7 +332,6 @@
 ||bdstatic.com^*/mip-*ad
 ||bdstatic.com^*/plugins/every_cookie_
 ||bdstatic.com^*/tam-ogel/
-||beareyes.com.cn/2/cat/js/*_right
 ||beeg.com/gtg/
 ||beforeitsnews.com/img/banner
 ||bejson.com/static/la.
@@ -355,7 +350,6 @@
 ||bjcathay.com/s?z=
 ||bjxty88.com/js/foot.js
 ||boluomao1.com/public/
-||botcm.com/zhanqun/
 ||boyfriendtv.com/ads/
 ||boyfriendtv.com/bftv/b/
 ||boyfriendtv.com/bftv/paysite/
@@ -455,7 +449,6 @@
 ||cuttlefly.com/direct-info/
 ||cww.net.cn/include/show.asp?boardid=
 ||cww.net.cn/js/urdev.js
-||cztv.com/201506/02/124d35111e8f180c96f99acbcbdf5de6.jpg
 ||da-fan-shu.cn/images/kuaijie.jpg
 ||daily-sun.com/assets/images/banner/
 ||dailysabah.com/ajax/get-ads-ajax?
@@ -538,7 +531,6 @@
 ||empirenovel.com/po.js
 ||eol.cn/e_busi/
 ||eol.cn/images/*1000-
-||eol.cn/js/global/jquery_ads.js
 ||eporner.com/cppb/
 ||eporner.com/dot/
 ||eporner.com/event.php
@@ -606,7 +598,6 @@
 ||gayxnow.com/static/js/vxg-fapcash.
 ||gayxnow.com/static/js/vxg-relais.js
 ||gayxnow.com/static/js/vxg-socle.js
-||gdmm.com*/mybt/
 ||gdmm.com/api.php?mod=js&bid=2111
 ||gdmm.com/images/leftbottom.png
 ||gdr3.com/us/
@@ -669,17 +660,14 @@
 ||hexun.com*/hx_news/hx_news_finalpage.js
 ||hexun.com/hxpage_jrtj2020/
 ||hexun.com/pc/js/datapopup.
-||hf365.com/0/14/31/00/14310068_933922.png
 ||hgyouxi.com/data/hgyouxiad/
 ||hkjunkcall.com/images/b_banner_
 ||hkmte.com/seo.js
-||hktvmall.com/api/preroll/getlist?
 ||hltv.org/img/*&s=
 ||homeschoolmath.net/a/
 ||hoopchina.com.cn/common/lazyloadad.js
 ||hoopchina.com.cn/topn
 ||hoopchina.com.cn/web/ad/
-||hoopchina.com.cn/web/widget/partner/*/promote.js
 ||hoopchina.com.cn^*/ad-pc-sdk.
 ||hqol.cn/up/ad/
 ||hsbianma.com/ad/
@@ -779,7 +767,6 @@
 ||jieshengit.com/1*.js
 ||jieshengit.com/js/*_
 ||jijidown.com/static/img/dongcidaci/
-||jinhua.com.cn/ad_pic/
 ||jinnanyq.com/js/zmjw.
 ||jitashe.org/template/jitashe/image/bc/3
 ||jizzberry.com/assets/f_load.js
@@ -900,6 +887,7 @@
 ||nordstromrack.com/sponsoredads/
 ||novelcool.com/files/js/auto_ads.js
 ||nrl.com^*/sponsors/
+||nsfwalbum.com/efds435m432.js
 ||ntdtv.com/assets/themes/ntd/js/article_ads.js
 ||nude-gals.com/images^
 ||nulltm.com/adv.js
@@ -990,7 +978,6 @@
 ||quora.com/ads/
 ||qvpublish.com/imp.
 ||qzhyc.com.cn/g.
-||rainpat.com/content/1360x55/
 ||randalls.com/abs/pub/xapi/search/sponsored-carousel?
 ||reddit.com/api/request_promo.json
 ||redgifs.com/assets/js/goctrl
@@ -1021,6 +1008,7 @@
 ||sentcss.com/get/showcase/
 ||seojiaoshi.cn/banner/
 ||setn.com/js/idlead.
+||sex3.com/ee/s/s/su
 ||sextvx.com/ads/
 ||sexyno1.com/mk-banner/
 ||shanhaimiwenlu.com/sh
@@ -1031,13 +1019,11 @@
 ||sina.com.cn/litong/
 ||sina.com.cn/other/src/app/financeapppics.js
 ||sinaimg.cn/finance/qihuofarm/
-||sinaimg.cn/finance/zwy/sidead_
 ||sinaimg.cn/unipro/
 ||skeimg.com/i/*.gif
 ||slashdot.org/ajax.pl?op=nel|
 ||sleazyneasy.com/contents/images-container/*.gif
 ||slickdeals.net/ad-stats/
-||smailpro.com/img/smailpro.com/banners/
 ||so.com/com/ads?
 ||so.com/index/advertise
 ||so.com/recomm/simi?
@@ -1063,7 +1049,6 @@
 ||startpage.com/*/adsense/search/async-ads.js
 ||startpage.com^*/afs/
 ||stay22.com/api/sponsors/
-||stheadline.com/images/heading-jm
 ||stockstar.com/api/?id=
 ||stripchat.com/api/external/
 ||stulip.org/static/js/header.js
@@ -1146,13 +1131,13 @@
 ||upday.com/api/ads/
 ||vanpeople.com/gg/
 ||vansky.com/agdg/homegg/
+||vansky.com/agdg/individual/
 ||vansky.com/agdg/middle/
 ||vansky.com/agdg/vans/adv
 ||vansky.com/index_files/*.gif
 ||variflight.com/carnoc/ad/
 ||vidcrunch.com/api/adserver/
 ||videojj.com/api/v1/plat_tags?
-||videojj.com/flash/bin/vjj_config.xml
 ||videosection.com/adv-agent.php
 ||vidstur.com/ads/preroll?
 ||vidzy.org/assets/1422e5de.js
@@ -1192,7 +1177,6 @@
 ||wodeshucheng5.com^*/1
 ||woozooo.com/img/*.js
 ||wowroms.com/arkzup-modal/
-||wp.com/static.shareasale.com/
 ||wsimg.com/parking-lander/
 ||wsj.com/asset/ace/ace.min.js
 ||wuyunks.com/1.
@@ -1272,6 +1256,5 @@
 ||zol.com.cn/js/ask/ask.js
 ||zrblog.net*/gg/
 ||zshorte.net/js/full-page.js
-||zztxt.net/public/wapbiquge/js/static.js
 ||zzup.com/ad*.php
 ||zzup.com/ad.php
