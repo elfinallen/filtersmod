@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-28 05:10:52 UTC
-! Total Rules: 1255
+! Last Updated: 2026-12-28 18:41:36 UTC
+! Total Rules: 1258
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -556,6 +556,7 @@
 ||fanquanwang.com/uploads/ad/
 ||fapality.com/js/initsite.js
 ||fapgoat.com/static/js/live.js
+||fapnado.com/ads/
 ||fcjav.com/jav-popup.
 ||fetlife.com/ads/
 ||fh21.com.cn/partners/
@@ -1065,7 +1066,9 @@
 ||tbib.org/gaming/
 ||tbib.org/tbib.
 ||tcmap.com.cn/js/b_
+||telegram-porn.com/js/onclick-ad.js
 ||terabox.com/api/ad/
+||tetra-cube.com/app-*.js?a=
 ||tgb.cn/res/js/tgbgg/
 ||thedailystar.net/sites/default/files/*_banner/index.html
 ||thefreedictionary.com/_/tr.ashx?

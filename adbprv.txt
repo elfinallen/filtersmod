@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-28 05:10:55 UTC
-! Total Rules: 3390
+! Last Updated: 2026-12-28 18:41:39 UTC
+! Total Rules: 3389
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -122,7 +122,6 @@
 /attpro/a?
 /autotrack.custom.js
 /autotrack.js
-/awpx_click.js
 /awstats.js
 /awstats_misc_tracker
 /awstats_misc_tracker.js
@@ -541,7 +540,6 @@
 /logging/v1/log|
 /logimpression?
 /logimpressions?
-/logs?ddsource=
 /logset.cgi?
 /loi/imp?
 /ls.gif?
@@ -1760,6 +1758,7 @@
 ||figma.com/api/figment-proxy/user-support?
 ||figma.com/api/web_logger/
 ||filmzie.com/api/v*/analytics/
+||fincutmen.com/monitoring|
 ||findgaytube.com/analytics.js
 ||fishki.net/counter/
 ||fittingbox.com/analytics/
@@ -1952,6 +1951,7 @@
 ||hexun.com/js/count.
 ||hexun.com/track/
 ||hidive.com/bundles/analytics
+||high-cdn.com/log.php?
 ||highwebmedia.com/cache/js/output.ed5f5a28fb27.js
 ||hindustantimes.com/cdp/user/ht
 ||hindustantimes.com/cdp/user/lm
@@ -2193,7 +2193,6 @@
 ||levelaccess.net/analytics/
 ||lg-chatbot.com/chatbot/v*/api/client_logger
 ||libcdnjs.com/api/event
-||licdn.com/*.gif?rnd=
 ||licdn.com/*li.lms-analytics/
 ||liczniki.org/hit.php
 ||lifenewsjr.com/xstat/
@@ -2242,7 +2241,6 @@
 ||low-ya.com/duplicate-ga-cookie
 ||lowendtalk.com/settings/analyticstick.json
 ||lowes.com/baymax/events/
-||lowes.com/k7x2m9/
 ||lowes.com/pharos/api/webtelemetry?
 ||lowes.com/resources/*/collect?
 ||lowescdn.com/gauge/
@@ -2357,6 +2355,7 @@
 ||mtvnservices.com/metrics/
 ||multporn.net/modules/statistics/statistics.php
 ||muragon.com/js/normal/gtag-event.js
+||musescore.com/components/data?
 ||musically.com/wp-content/plugins/jetpack/jetpack_vendor/automattic/woocommerce-analytics
 ||mxmkitchen.com/in/pcl/track.php
 ||myanimelist.net/static/logging.html
