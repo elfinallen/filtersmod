@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-28 18:41:39 UTC
-! Total Rules: 3389
+! Last Updated: 2026-12-29 06:16:59 UTC
+! Total Rules: 3381
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -387,7 +387,6 @@
 /get_geoip?
 /get_site_data?requestuuid=
 /get_tracking_url.
-/getlog.gif
 /ghost-stats.min.js
 /glancecobrowseloader_
 /glimr-sdk.
@@ -408,7 +407,6 @@
 /gtag/js?
 /gtag/js?id=
 /gtagv4.js
-/gtgcore/?id=
 /gtm-suite.js
 /gtm.js
 /gtm.js?id=gtm-
@@ -651,7 +649,6 @@
 /phenomtrack.min.js
 /phoenixgoogleanalytics.min.js
 /php-stats.js
-/piano-analytics.js
 /piano/engagement
 /pincttracking.js
 /ping.gif?
@@ -727,7 +724,6 @@
 /public/assets/js/track-internal-links.js
 /public/statsd
 /publisher:getclientid?key=
-/publitas-stats.js
 /pum/*/analytics/*
 /pushly-sdk.min.js
 /pv.gif?
@@ -755,7 +751,6 @@
 /rdstation-popup.min.js
 /realtimeapi/impression?
 /referrer.js
-/relevanceapi/visitorinfo
 /remote-weblab-triggers/*
 /rendertimingpixel.
 /report-error?msg=
@@ -1334,6 +1329,7 @@
 ||blog-rss.com/track/
 ||blogmura.com/js/*/gtag-event-
 ||bloombergbusiness.com/horizon/track
+||bloomreach.com/js/brweb.min.js
 ||bmscdn.com/m6/scripts/libs/bms-analytics.js
 ||bmwblog.com/1mvdrufwopdv.js
 ||bnesim.com/js/trackers.js
@@ -2321,7 +2317,6 @@
 ||microsoft.com/etc.clientlibs/microsoft/clientlibs/exp-analytics/
 ||microsoft.com/library/svy/broker.js
 ||miniwebtool.com/js/mwt-analytics.
-||mirakl.net/mtag.min.js
 ||misumi-ec.com/api/v1/log/
 ||misumi-ec.com/vcommon/common/js/karte.js
 ||mixi.net/static/js/build/mixi-analysis
@@ -2411,7 +2406,6 @@
 ||nexon.com/nxlog-collect/
 ||nexstardigital.net/segment.js
 ||nextdoor.com/events/
-||niceincontact.com/logger-public
 ||nijiurachan.net/analytics/
 ||nike.com*/trackingconfig?
 ||nike.com/assets/measure/data-capture/
@@ -2591,7 +2585,6 @@
 ||publicwww.com/mtm/mtm.js
 ||pullandbear.com/integration/zenit/events/hit
 ||puntodebreak.com/themes/sami/js/optimized/add_event_analytics_clic_mdba.js
-||purevpn.com/nm7sjdp/
 ||purpledotprice.com/api/*/track|
 ||px-cdn.net/b/
 ||px-cdn.net^*/collector
@@ -3056,7 +3049,6 @@
 ||trip.com/bee/collect
 ||trip.com/restapi/soa2/*/clog
 ||trip.com/restapi/soa2/*/tripads.json
-||tripcdn.com/bf.gif
 ||tripcdn.com/modules/ibu/xtracker/
 ||trivago.com/tracking/
 ||trnox.com/ssp/ws/*/action/log?

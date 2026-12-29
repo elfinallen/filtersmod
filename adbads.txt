@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-28 18:41:36 UTC
-! Total Rules: 1258
+! Last Updated: 2026-12-29 06:16:56 UTC
+! Total Rules: 1256
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -152,7 +152,6 @@
 /js/wlfloat.js
 /js/xiaxuanfu.js
 /jsads-1.4.min.js
-/k960g90.
 /lapi/sign/web/getinfo
 /live173/640320_
 /live173_*/46860.
@@ -163,7 +162,6 @@
 /module/adsview/*
 /mshow.aspx?aid=
 /nb/f_ls.js
-/nbk/frnd_ld.js
 /nforum/files/adv/*
 /nordvpn/autoptimize_
 /ntes-ad-cloud.
@@ -242,7 +240,6 @@
 /view/img/b72890.jpg
 /vmind.qqvideo.tc.qq.com^
 /wap88ysw/jk/toubu.js
-/wdzj_banners.js
 /webadvert.php?ad_name=
 /wp-content/plugins/ad-inserter/js/ai-functions.min.js
 /wp-content/plugins/best-ads-block-detector/*
@@ -478,7 +475,6 @@
 ||divcss5.com*/liping/
 ||djdedu.net/static/*.gif
 ||dmzj.com/js/ad/
-||dmzj1.com/js/ad/
 ||dnxtc.net/xiaobing/
 ||docin.com/jsp_cn/ad/
 ||doczj.com/js/common.js
@@ -504,7 +500,6 @@
 ||dy2018.com/js/tj.js
 ||dy2018.com/js17/
 ||dy2018.com/jsdd/
-||dytt.com/pc.js
 ||dz19.net/addimg/
 ||dzmanga.com/s/page_runtime_v5.js
 ||eastday.com/jscss/v4/js/lib/dspload.js
@@ -554,6 +549,7 @@
 ||fang.com/house/ajaxrequest/advertlget.
 ||fanmtl.com/*/js/ad/*.js
 ||fanquanwang.com/uploads/ad/
+||fapadise.com/public/assets/banners/
 ||fapality.com/js/initsite.js
 ||fapgoat.com/static/js/live.js
 ||fapnado.com/ads/
@@ -568,7 +564,6 @@
 ||fishki.net/code?
 ||flighty.cn/images/
 ||flystream.net/api/ads/
-||flyzy2005.com/wp-content/*/bandwagonhost-top.
 ||fobshanghai.com/bbsad/
 ||foodmate.net/file/script/a
 ||forabodiesonly.com/mopar/sidebarbanners/
@@ -716,7 +711,9 @@
 ||imglnkx.com/*/*_banner*.gif
 ||imgtuku.com/images/20*.gif
 ||imparteconocimientos.com/recursos/anti-adblocker.js
+||indianexpress.com/wp-content/plugins/express-ad-code-manager/
 ||indianexpress.com/wp-content/themes/indianexpress/js/vendor/min/optimise-taboola-
+||indianexpress.com/wp-content/themes/indianexpress/js/vendor/taboola.js
 ||indiatimes.com/manageads/
 ||indiatimes.com/toiads_
 ||informer.com/web/bannerinf
@@ -736,7 +733,6 @@
 ||iqiyi.com/*/ad/*/feature_feed_ad?
 ||iqnew.com/d/js/m/thea
 ||isso.com.cn/club/adv
-||it610.com/views/front/js/special/
 ||itbulu.com/banner/
 ||itc.cn/base/core/gg_
 ||ithome.com/api/lapin/
@@ -754,6 +750,7 @@
 ||javhub.net/ps/ujxtsc.js
 ||javideo.net/js/popup
 ||javideo.net/js/popup.js
+||javlibrary.com/img/bnr*.gif
 ||javlibrary.com/js/b3nr*.js
 ||javmost.com/src/jpm.js
 ||javplayer.org/jav-popup.
@@ -789,6 +786,7 @@
 ||jxcn.cn/js/hotpic_
 ||jxnews.com.cn/first/js/home/index_ad
 ||jxnews.com.cn^*_ad_
+||jyfw.cn/nav/cf_
 ||kanjiantu.com/images/*.gif
 ||kaotic.com/templates/*/static/player/video.js/videojs-vast-
 ||kekenet.com/images/*980
@@ -893,7 +891,6 @@
 ||nude-gals.com/images^
 ||nulltm.com/adv.js
 ||nvdst.com/adx_
-||nvdst.com/promo/banners/
 ||nvdst.com/templates/frontend/white/js/_pnuvid.js
 ||nychinaren.com/houbei/
 ||ogfap.com/ad/
@@ -955,12 +952,12 @@
 ||prettyvirgin.com/images/banners/
 ||primevideo.com/cdp/getvideoads
 ||proginn.com/cms/10000/
+||projectorcentral.com/*?bid=
 ||ps123.net/myfile/
 ||pubjav.com/jav-popup.
 ||qhnews.com/tupian/
 ||qiuw.com/static/xin-ad.js
 ||qixingquan.com/qxq-images/js/qxq_t.js
-||qiyipic.com/common/*_alink
 ||qiyipic.com/zongyi/*banner01.jpg
 ||qizhihaotian.com^*.js
 ||qk6.org/file/script/
@@ -1051,6 +1048,7 @@
 ||startpage.com^*/afs/
 ||stay22.com/api/sponsors/
 ||stockstar.com/api/?id=
+||streamxx.net/api/v*/public/normal-ads?
 ||stripchat.com/api/external/
 ||stulip.org/static/js/header.js
 ||subserieshd.com/banner/
