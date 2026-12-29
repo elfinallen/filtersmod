@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-29 06:16:56 UTC
-! Total Rules: 1256
+! Last Updated: 2026-12-29 16:17:00 UTC
+! Total Rules: 1257
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -212,6 +212,7 @@
 /smflow/get.*=gadcallback_
 /source/plugin/drk_ledadv/*
 /spacedesc=
+/splash.php?*idzone=
 /static/23wx/idd.js
 /static/2biqu/twgdh.js
 /static/adsview/*
@@ -717,6 +718,7 @@
 ||indiatimes.com/manageads/
 ||indiatimes.com/toiads_
 ||informer.com/web/bannerinf
+||instagram.com/ads/igwww_ads_graphql/
 ||instagram.com/api/v*/injected_story_units/
 ||instant-gaming.com/affgames/
 ||instant-gaming.com/api/banner/partner/loader.js
@@ -1066,7 +1068,6 @@
 ||tcmap.com.cn/js/b_
 ||telegram-porn.com/js/onclick-ad.js
 ||terabox.com/api/ad/
-||tetra-cube.com/app-*.js?a=
 ||tgb.cn/res/js/tgbgg/
 ||thedailystar.net/sites/default/files/*_banner/index.html
 ||thefreedictionary.com/_/tr.ashx?
