@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-30 05:23:34 UTC
-! Total Rules: 1245
+! Last Updated: 2026-12-30 16:02:42 UTC
+! Total Rules: 1246
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -671,6 +671,7 @@
 ||huanqiu.com/statics/*/dist/js/detected_block.js
 ||huarenjie.com/attachment/myfiles/
 ||huibaihe.net/static/730-580.
+||huijiwiki.com/api/advertising/
 ||humix.com/video.js
 ||huoche.net/images/pc/ad_
 ||hupu.com^*/interfacead/

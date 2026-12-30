@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-30 05:23:36 UTC
-! Total Rules: 3381
+! Last Updated: 2026-12-30 16:02:44 UTC
+! Total Rules: 3384
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -229,7 +229,6 @@
 /clickstream.js
 /clicktag.js
 /clicktrack/*
-/clicktracking.js
 /clicktrue_invocation.js?
 /clientele/reports/*
 /cls_report?
@@ -455,6 +454,7 @@
 /in/track?data=
 /ingest/*ip=*&ver=
 /ingest/array/*/config.js
+/ingest/event?
 /ingest/i/v0/*
 /init?*&fallbackuserid=
 /insales_counter.js?
@@ -522,6 +522,7 @@
 /log?action=
 /log?count=
 /log?data=
+/log?entry=
 /log?format=
 /log?id=
 /log?method=
@@ -822,6 +823,7 @@
 /smartpixel.
 /smarttag-prod.js
 /smarttag.js
+/smarttag/smarttag-
 /smarttag_prod.js
 /smetrics.*/b/ss/*
 /smetrics.*/id?
@@ -1615,6 +1617,8 @@
 ||duckduckgo.com/t/
 ||duckduckgo.com/y.js?ifu=
 ||ducttapeai.com/api/tracking/event
+||duetdisplay.com/api/track-landing-view?
+||duetdisplay.com/js/landing-analytics.js
 ||dumbingofage.com/?feed-stats-post-id=
 ||duolingo.com/api/1/sync/batch
 ||dutchie.com/telemetry|
@@ -2510,7 +2514,6 @@
 ||paypalobjects.com/web/res/*/js/summary-analytics.js
 ||paytr.com/securemetric/
 ||pazarama.com/event-collector-worker.js
-||pcapredict.com/js/sensor.js
 ||pcgamesn.com/cdn-cgi/trace
 ||pcgamesn.com/cdn-cgi/trace|
 ||pcmag.com/js/ga.js
