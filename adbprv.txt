@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2026-12-31 05:25:44 UTC
-! Total Rules: 3386
+! Last Updated: 2026-12-31 16:03:17 UTC
+! Total Rules: 3385
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -242,7 +242,6 @@
 /coinhive.min.js
 /collect-*/pageview|
 /collect.gif?
-/collect/metric|
 /collect/pv?
 /collect?configid=
 /collect?event=
@@ -369,6 +368,7 @@
 /frontend-metrics^
 /g/collect?
 /ga-events.js
+/ga-tracking.js
 /ga2.js
 /ga_helper.js
 /gaaddons.js
@@ -619,7 +619,6 @@
 /otautoblock.js
 /otel/v1/logs
 /otel/v1/metrics
-/otel/v1/traces
 /otlp/traces
 /ouibounce.min.js
 /outloging.js
@@ -823,7 +822,6 @@
 /smartpixel.
 /smarttag-prod.js
 /smarttag.js
-/smarttag/smarttag-
 /smarttag_prod.js
 /smetrics.*/b/ss/*
 /smetrics.*/id?
@@ -921,6 +919,7 @@
 /track/impressions?
 /track/open.php?
 /track/pageviews/*
+/track/pixel/*
 /track/statistic/*
 /track?*&event=
 /track?_event=
@@ -963,9 +962,9 @@
 /trackingpixel/*
 /trackit.js
 /trackjs.js
+/trackpush.min.js
 /traffic-source-cookie.
 /traffic-source-cookie/*
-/transparent_pixel.png
 /transpix.gif
 /trckutil.min.js
 /trk.*/impression/*
@@ -2012,7 +2011,6 @@
 ||ifcmarkets.com/m59p/
 ||ifeng.com/i?p=
 ||ifsagram*.com/vt_beacon.php
-||iheart.com/api/v3/playback/reporting
 ||iheart.com/events
 ||ikarishintou.com/js/outloging*.js
 ||ilikenews.com/core/modules/statistics/statistics.php
@@ -2555,6 +2553,8 @@
 ||plutotv.net/measurements/
 ||pockettactics.com/cdn-cgi/trace
 ||poe.com/api/ping
+||polarbyte.com/scripts/latest/reach/pb-reach.iife.min.js
+||polarbyte.com/scripts/latest/survey/pb-survey.iife.min.js
 ||popularmechanics.com/_assets/oply/
 ||popularwidget.com/tracker/
 ||pornbest.org/site/stat?
@@ -2724,7 +2724,6 @@
 ||savefrom.net/build/js/experimentloader.js
 ||sayurbox.com/v1/track.gif
 ||sbsun.com/script.js
-||scanalert.com/meter/
 ||scheels.com/metrics/
 ||schemaapp.com/pagecount
 ||scinable.net/access?vid=
