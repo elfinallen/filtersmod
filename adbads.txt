@@ -1,7 +1,7 @@
 ! Title: Adblock Advert
 ! Description: Ads Filter composed of AdGuard Base & Chinese Filter, removed uncommon rules.
-! Last Updated: 2026-12-30 21:51:57 UTC
-! Total Rules: 1246
+! Last Updated: 2026-12-31 05:25:41 UTC
+! Total Rules: 1236
 ! Expires: 5 days
 /a/ipn/js/*
 /ab_my/pc_pf.js
@@ -84,6 +84,7 @@
 /duilian2.
 /duoteimg/dtnew_recom_img/duoteself/*
 /dupa.gif?z=
+/dygg_
 /dynamic-pop-comb.min.js
 /dzwww/ad_dzw_inner.js
 /emwappopads/*
@@ -311,7 +312,6 @@
 ||baidu.com/article/ajax/getmarticlestepdata?
 ||baidu.com/buy/ad/home
 ||baidu.com/ndwkasp/
-||baidu.com/newspage/api/getadsdata?
 ||baidu.com/newspage/api/getmobads?
 ||baidu.com/videoui/api/videopcads?
 ||baidu.com/xpage/interface/get
@@ -432,7 +432,6 @@
 ||cpmstar.com/cached/
 ||cpmstar.com/view.aspx
 ||cr173.com/show/
-||cr173.com/skinb/
 ||crdroid.net/js/adblock-checker.min.js
 ||creaders.net*/ad_func.js
 ||cricbuzz.com/api/adverts/
@@ -447,15 +446,12 @@
 ||cww.net.cn/js/urdev.js
 ||daily-sun.com/assets/images/banner/
 ||dailysabah.com/ajax/get-ads-ajax?
-||dalao.net/ggcj/ads.
-||dalao.net/lunbo/lbgj.
 ||dangdang.com/adall.
 ||daysou.com/images/huaweicloud.png
 ||dbw.cn/eap/js/db/dbwad_
 ||dditscdn.com/*/advertisement.js
 ||ddshu.net/a_d_code/
 ||derpicdn.net/spns/*.gif
-||deyangs.com/img/
 ||dfcfw.com/download/d25411840164398846730_w690h389.
 ||dfcfw.com/emfloatframe/
 ||dfcfw.com/js/news/fundfloatmedia_
@@ -466,7 +462,6 @@
 ||diaoyu123.com/cpro/show.js
 ||digitaloceanspaces.com/woohoo/
 ||digitaloceanspaces.com^*-banner
-||dingdangsheji.com^*/%e7%94%bb%e6%9d%bf-
 ||dioimg.net/images/*.gif
 ||distrowatch.com/images/cpxtu/
 ||distrowatch.com/images/k/
@@ -542,7 +537,6 @@
 ||facebook.com/network_ads_common
 ||faloo.com/ou/site/
 ||familydoctor.com.cn/c/a/000/ggw_
-||fang.com/house/ajaxrequest/advertlget.
 ||fanmtl.com/*/js/ad/*.js
 ||fanquanwang.com/uploads/ad/
 ||fapadise.com/public/assets/banners/
@@ -600,7 +594,6 @@
 ||girigirilove.com/upload/banner*.gif
 ||girigirilove.com^*/appconfigdata?key=adver_
 ||girls-games.org/bnr/
-||gk99.com/static/js/a-d-sys.js
 ||gmbbk.com/bbsgmbbk/
 ||gmbuluo.net/js/
 ||gongshe99.com/d/js/gongshe/gsw
@@ -817,7 +810,6 @@
 ||lsforum.net/yahooad/
 ||luxuretv.com/includes/videofixe-js-*/videojs_*.vast.vpaid.js
 ||lxapk.com/wp-content/uploads/*.gif
-||lzbao.net/mtvbox.
 ||lzep.cn/ep/sda/
 ||macys.com/sitemonetization/v1/sponsored-products/
 ||madnessporn.com/mad/
@@ -1086,7 +1078,6 @@
 ||topthink.com/api/basic/
 ||torrindex.net/images/ads/
 ||torrindex.net/images/epv/
-||touimg.com/u/20200306/12094716.gif
 ||toutiaoyule.com/n/dspshow.
 ||toyhax.com/tfwiki/banner.html
 ||tq121.com.cn/j/ad/
@@ -1241,7 +1232,6 @@
 ||zhongyoo.com/shuju/
 ||zhulong.com/detail/flooronead?
 ||ziffstatic.com/pg/
-||zk789.cn/res/scripts/show/netsys/show.ashx
 ||zol-img.com.cn/detail/js/module/app-download-float/script.js
 ||zol.com.cn/adrs/
 ||zol.com.cn/js/ask/ask.js
