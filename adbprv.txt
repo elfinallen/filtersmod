@@ -1,7 +1,7 @@
 ! Title: Adblock Privacy
 ! Description: Privacy Filter composed of AdGuard tracking & EasyPrivacy, removed uncommon rules.
-! Last Updated: 2027-01-02 05:13:24 UTC
-! Total Rules: 3384
+! Last Updated: 2027-01-02 15:10:05 UTC
+! Total Rules: 3383
 ! Expires: 5 days
 /a.gif?
 /a/elevar/static/*
@@ -49,7 +49,6 @@
 /analytics-data-collector.min.js
 /analytics-dotcom/*
 /analytics-event-adapter.
-/analytics-gjc-min.js
 /analytics-helper.js
 /analytics-js/*
 /analytics-minimal-v4.js
@@ -238,7 +237,6 @@
 /cocoon-master/lib/analytics/access.php?
 /cofinahits.js
 /cohesion-latest.min.js
-/cohesion-tpo.min.js
 /coinhive.min.js
 /collect-*/pageview|
 /collect.gif?
@@ -2190,6 +2188,7 @@
 ||levelaccess.net/analytics/
 ||lg-chatbot.com/chatbot/v*/api/client_logger
 ||libcdnjs.com/api/event
+||libertycity.net/js/2fa/fp.min.js
 ||licdn.com/*li.lms-analytics/
 ||liczniki.org/hit.php
 ||lifenewsjr.com/xstat/
@@ -2736,6 +2735,7 @@
 ||searchunify.com/analytics/suanlytics.png
 ||secretcv.com/log/
 ||secureserver.net/t/
+||seekingalpha.com/mone_v2
 ||seesaa.net/common/track.gif^
 ||segmentapis.com/v1/t
 ||selenagomez.com/*/umg-analytics/
@@ -2796,7 +2796,6 @@
 ||skillshare.com/events/track
 ||slack.com/beacon/
 ||slack.com/clog/track/
-||slashdot.org/images/js.gif
 ||slate.com/analytics?
 ||smallpdf.com/build/track-js.js
 ||smart-bdash.com/receptions/action/impression
